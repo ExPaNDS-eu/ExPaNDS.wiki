@@ -1,4 +1,3 @@
-# Useful links and first steps
 ## ExPaNDS on the web
 Visit our [expands.eu](https://expands.eu) website to find out more about our objectives, partners, news and vacancies. For PaNOSC, go to [panosc.eu](https://panosc.eu) and to [this github repository](https://github.com/panosc-eu/panosc).
 
@@ -18,7 +17,7 @@ Working for ExPaNDS and not yet in the `all at expands.eu` mailing list distribu
 - WP5: training `wp5-expands.eu`
 - WP6: communication and outreach `wp6-expands.eu`
 
-For all details on mailing lists, visit the [dedicated wiki page](https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Internal-communication:-use-of-mailing-lists).
+For all details on mailing lists, visit the [dedicated wiki page](https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Mailing-lists).
 
 ## How to connect to the Photon and Neutron chat facility?
 We also have a chat facility for all ExPaNDS and PaNOSC contributors to exchange directly and in a more agile environment than e-mails. You will receive the invitation link to [panosc.slack.com](https://panosc.slack.com) in your welcome message to `all at expands.eu`. In case of doubt, just send a mail to `info at expands.eu` and we will send it again.
