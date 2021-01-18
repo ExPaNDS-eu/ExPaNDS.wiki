@@ -14,7 +14,7 @@ You should be subscribed to the all-expands.eu mailing list as soon as you join 
 Work packages mailing lists are **public lists** (everyone can send messages) and set to **automatically accept new subscribers**. You can subscribe sending an empty email to the address provided in the 'How to subscribe' column. FYI, they are currently mostly used within WP2, WP3 and WP4. 
 |List address|Purpose|Recipients|How to subscribe|How to unsubscribe
 |-|-|-|-|-
-|:mailbox:`wp1 at expands.eu`|Information on **management and sustainability** for the project|All ~10 people involved in WP1|:email:`wp1-expands.eu-subscribe@desy.de`|:email:`wp1-expands.eu-unsubscribe@desy.de`
+|:mailbox:`wp1 at expands.eu`|Information on **management and sustainability** for the project|All ~10 people involved in WP1|:email:`wp1-expands.eu-subscribe at desy.de`|:email:`wp1-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp2 at expands.eu`|Information and discussion on **FAIR** related tasks|All ~20 people involved in WP2|:email:`wp2-expands.eu-subscribe at desy.de`|:email:`wp2-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp3 at expands.eu`|Information and discussion on **data catalogues** related tasks|All ~60 people involved in WP3 (list merged with PaNOSC's)|:email:`wp3-expands.eu-subscribe at desy.de`|:email:`wp3-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp4 at expands.eu`|Information and discussion on **data analysis** related tasks|All ~40 people involved in WP4|:email:`wp4-expands.eu-subscribe at desy.de`|:email:`wp4-expands.eu-unsubscribe at desy.de`
