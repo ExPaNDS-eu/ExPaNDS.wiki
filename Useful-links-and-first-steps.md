@@ -9,8 +9,9 @@ There is also a [shared calendar](https://calendar.google.com/calendar?cid=YWJnY
 For registered contributors, the internal project's directory can be found [here on MS SharePoint](https://dlsltd.sharepoint.com/sites/GRA0046). If you don't have access, please send a request to `info at expands.eu`. Once in there you will be able to access e.g. the `who's who` table with all you need to know about your new colleagues. Look for `ExPaNDS who's who.xlsx` in `Documents > General` and fill your own personal data.
 
 ## How to register to internal mailing lists?
-Working for ExPaNDS and not yet in the `all at expands.eu` mailing list distribution? Please send a request to `info at expands.eu`. This list is for general information on the project and is supposed to reach all contributors.  
-For the lists that are specific to the work-packages, you can automatically subscribe sending an empty mail to `<list_name>-subscribe at desy.de`, to the list(s) you are interested in:
+Working for ExPaNDS and not yet in the `all at expands.eu` mailing list distribution? Please send a request to `info at expands.eu`. This list is for general information on the project and is supposed to reach all contributors.
+
+For the work-packages lists, you can automatically subscribe sending an empty mail to `<list_name>-subscribe at desy.de`, to the list(s) you are interested in:
 - WP1: management and sustainability `wp1-expands.eu`
 - WP2: FAIR `wp2-expands.eu`
 - WP3: data catalogues `wp3-expands.eu`
@@ -18,7 +19,7 @@ For the lists that are specific to the work-packages, you can automatically subs
 - WP5: training `wp5-expands.eu`
 - WP6: communication and outreach `wp6-expands.eu`
 
-For all details on mailing lists, visit the [dedicated wiki page](https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Mailing-lists).
+For all details on mailing lists, visit [this dedicated wiki page](https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Mailing-lists).
 
 ## How to connect to the Photon and Neutron chat facility?
 We also have a chat facility for all ExPaNDS and PaNOSC contributors to exchange directly and in a more agile environment than e-mails. You will receive the invitation link to [panosc.slack.com](https://panosc.slack.com) in your welcome message to `all at expands.eu`. In case of doubt, just send a mail to `info at expands.eu` and we will send it again.
