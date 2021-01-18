@@ -26,13 +26,13 @@ Boards mailing lists are **private lists** and sending a message is moderated fo
 |-|-|-|-
 |:mailbox:`cb at expands.eu`|Collaboration discussion between ExPaNDS partners representatives|~20 **Collaboration Board** members|:email:`cb-expands.eu-unsubscribe at desy.de`
 |:mailbox:`eb at expands.eu`|Project management discussion between ExPaNDS WP leaders|~20 **Executive Board** members|:email:`eb-expands.eu-unsubscribe at desy.de`
-|:mailbox:`elg at expands.eu`|Liaison with EOSC secretariat and other 5b projects|~5 **EOSC Liaison Group** members|:email:`elg-expands.eu-unsubscribe@desy.de`
-|:mailbox:`tcb at expands.eu`|Technical discussion between ExPaNDS partners representatives|~12 **Technical Coordination Board** members|:email:`tcb-expands.eu-unsubscribe@desy.de`
+|:mailbox:`elg at expands.eu`|Liaison with EOSC secretariat and other 5b projects|~5 **EOSC Liaison Group** members|:email:`elg-expands.eu-unsubscribe at desy.de`
+|:mailbox:`tcb at expands.eu`|Technical discussion between ExPaNDS partners representatives|~12 **Technical Coordination Board** members|:email:`tcb-expands.eu-unsubscribe at desy.de`
 ## Legal and finances
 Subscription to these lists is restricted to legal and financial contacts of ExPaNDS partners, as they are identified in the EU portal. The protection of personal data in ExPaNDS is explained in the [POPD requirements](https://dlsltd.sharepoint.com/:b:/r/sites/GRA0046/Shared%20Documents/Deliverables/Confidential/7.1%20Protection%20of%20Personal%20Data%20Requirement%20No1.pdf?csf=1&web=1&e=r4ZRio).
 |List address|Purpose|Recipients|Who can send messages|How to unsubscribe
 |-|-|-|-|-
-|:mailbox:`legal at expands.eu`|Information or requests on legal matters|~15 partners legal representatives|Moderated|:email:`legal-expands.eu-unsubscribe@desy.de`
-|:mailbox:`finance at expands.eu`|Information or requests on financial reporting|~20 partners financial representatives (as identified in EU portal)|Moderated|:email:`finance-expands.eu-unsubscribe@desy.de`
-|:mailbox:`popd at expands.eu`|Questions or requests on ExPaNDS's handling of personal data|2 people responsible for personal data protection for ExPaNDS|Public list|:email:`popd-expands.eu-unsubscribe@desy.de`
+|:mailbox:`legal at expands.eu`|Information or requests on legal matters|~15 partners legal representatives|Moderated|:email:`legal-expands.eu-unsubscribe at desy.de`
+|:mailbox:`finance at expands.eu`|Information or requests on financial reporting|~20 partners financial representatives (as identified in EU portal)|Moderated|:email:`finance-expands.eu-unsubscribe at desy.de`
+|:mailbox:`popd at expands.eu`|Questions or requests on ExPaNDS's handling of personal data|2 people responsible for personal data protection for ExPaNDS|Public list|:email:`popd-expands.eu-unsubscribe at desy.de`
 
