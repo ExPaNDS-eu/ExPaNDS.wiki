@@ -1,4 +1,26 @@
 Welcome to ExPaNDS' wiki. 
-# Contents
-- [Useful links and first steps](./Useful-links-and-first-steps): your landing page for ExPaNDS on the web and to the main internal communication tools
-- [Mailing lists](./Mailing-lists): list of project's mailing list and all associated information
+
+# FAQ
+## I'm new, where do I go and how do I subscribe to the mailing lists?
+Your landing page for ExPaNDS on the web and to the main internal communication tools is in the [useful links and first steps](./Useful-links-and-first-steps).
+
+## What is the difference between ExPaNDS and PaNOSC?
+Short answer: both want to make FAIR a reality for the Photon and Neutron communities in Europe and
+- ExPaNDS is a consortium of **National** Research Infrastructures (RIs) whereas
+- PaNOSC is a consortium of **European** RIs.
+
+Longer answer: see detailed mapping of activities in both projects [*under construction here*](./Mapping-ExPaNDS-and-PaNOSC-activites).
+
+## What does FAIR mean?
+FAIR is a set of [principles](https://www.go-fair.org/fair-principles/) that describes the attributes data need to have to enable and enhance **reuse**, by humans and machines.
+It means **F**indable, **A**ccessible, **I**nteroperable and **R**eusable and is a prerequisite to open science.  
+*Source and more details: look for the recording of the FAIR for facilities workshop at t~10min in [the resources section of expands.eu](https://expands.eu/presentations/)*.
+
+## Where is the description of work of the project?
+If you have access to the SharePoint, the latest version is [here](https://dlsltd.sharepoint.com/:f:/r/sites/GRA0046/Shared%20Documents/Project?csf=1&web=1&e=2fsDj7). If you don't have access to the SharePoint then make a request to `info at expands.eu`.
+
+## Where are the deliverables?
+All public deliverables are in our [ExPaNDS website](https://expands.eu/deliverables/) and [Zenodo community](https://zenodo.org/communities/expands). For a structured view of past and upcoming deliverables you can also have a look [in our project reporting page](https://expands-eu.github.io/WP1-reporting/deliverables.html).
+
+## Any other question?
+Ask `info at expands.eu` to be added to the ExPaNDS-eu organisation and be able to contribute to this page yourself.
