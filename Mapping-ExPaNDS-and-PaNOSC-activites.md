@@ -1,3 +1,6 @@
+# Our facilities landscape
+![Facilities map](https://github.com/ExPaNDS-eu/ExPaNDS/blob/master/WP1/ExPaNDS-PaNOSC-partners-map.png)
+
 # Introduction
 Four levels of collaboration between ExPaNDS and PaNOSC have been identified:
 - Common work: where collaboration should be the highest, where we are "joining forces"
