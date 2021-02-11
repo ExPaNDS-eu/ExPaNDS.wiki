@@ -1,40 +1,45 @@
 # Our facilities landscape
 ![Facilities map](https://github.com/ExPaNDS-eu/ExPaNDS/blob/master/WP1/ExPaNDS-PaNOSC-partners-map.png)
-
+_Credits to Patrick Fuhrmann (see [complete presentation from the PaN EOSC Symposium](https://doi.org/10.5281/zenodo.4279166))._
 # Introduction
-Four levels of collaboration between ExPaNDS and PaNOSC have been identified:
+There are four levels of collaboration between our two EU projects ExPaNDS and PaNOSC:
 - Common work: where collaboration should be the highest, where we are "joining forces"
-- Complementary work: where our two descriptions of work can help fill each other's gaps
+- Complementary work: where our two descriptions of work can feed into one another
 - Parallel work: facility-dependant work that cannot be spared but where the community can support by sharing experience
 - Extra: areas of the descriptions of work that are completely different
 
 # Common work
-|Activity|PaNOSC|ExPaNDS|
-|-|-|-
-|Risk assessment and monitoring|WP1|WP1
-|Project DMP and handling of personal data|WP1|WP1
-|Common search API|WP3|WP3
-|Organisation of training workshops|WP8|WP5
-|Dissemination activities with a different focus for national vs European stakeholders|WP9|WP6
-|EOSC integration of the services|WP6|WP1, WP3, WP4|
-|Sustainability policy|WP7|WP1
+The following activities are carried out with the aim to maximise the pooling of resources. Regular meetings are held between the matching work packages and common or coherent outputs are produced.
+|WPs|Domain|Common activities|Links
+|-|-|-|-|
+|WP1s|**Risk analysis**|- Align methodology for assessment and monitoring of project risks<br>- Review common risks together|- [PaNOSC risk register](https://tinyurl.com/PaNOSC-risks)<br>- [ExPaNDS risk register](https://tinyurl.com/ExPaNDS-risks)
+|WP1s|**Project DMP**|- Share initial Data Management Plans and evolutions<br>- Consult on handling of personal data|- [PaNOSC DMP](https://github.com/panosc-eu/panosc/tree/master/Submitted%20Deliverables/D1.2%20Data%20Management%20Plan)<br>- [ExPaNDS DMP](https://doi.org/10.5281/zenodo.3672926)
+|WP3s|**Common search API**|Develop together the search API to be used by all PaN facilities (meta)data catalogues|[PaNOSC WP3 / Search API](https://confluence.panosc.eu/display/wp3/Search+API)
+|WP6/1|**EOSC integration**|Align with EOSC interoperability framework|
+|WP7/1|**Sustainability**|Converge on the sustainability policies applied to the technical WPs|[ExPaNDS sustainability policy](https://doi.org/10.5281/zenodo.3715279)
+|WP8/5|**Training**|Jointly organise training workshops|- FAIR workshop<br>- Train the trainers workshop
+|WP9/6|**Dissemination**|Jointly communicate, share events and news|- [PaNOSC.eu](https://www.panosc.eu/news/)<br>- [ExPaNDS.eu](https://expands.eu/newsevents/)
 
 # Complementary work
-|Activity|PaNOSC|ExPaNDS|
-|-|-|-
-|Instrument DMP|DMP template|Use cases to demonstrate the implementation and added-value of the template
-|Ontology works|Propose new definitions to NeXus|Definition of PaN techniques, script to assign PIDs to NeXus terms
-|PaN portal|Development of the portal as single entry point to all PaNOSC data catalogues and services|Deployment of the portal at national facilities
-|PaN-learning platform|Update of the e-learning platform|Aggregation of training material
+In the following activities, our two projects have a different focus, enabling a complementary of our results. Contributors from the two projects are also highly involved in each other's work to make sure the alignment is thorough.
+|WPs|Domain|PaNOSC focus|ExPaNDS focus|Links
+|-|-|-|-|-
+|WP2s|**Instrument DMPs**|Develop a PaN-ready Data Management Plan template|Demonstrate the added-value of the DMP template with use cases where it is implemented|
+|WP2s|**Data policy framework**|Update the PaNdata policy to make it FAIR aware|Abstract the PaNOSC data policy framework to higher level principles to make it compatible with national policies|- [PaNOSC data policy framework](https://doi.org/10.5281/zenodo.3862701)<br>- [ExPaNDS extended data policy framework](https://doi.org/10.5281/zenodo.4014811) 
+|WP3s|**PaN Ontologies**|Propose new definitions to NeXus|- Define an ontology for PaN techniques<br>- Develop a script to assign PIDs to NeXus terms, making them FAIRer
+|WP4s|**PaN portal**|Develop a portal for single entry point to all PaN data catalogues and services|Deploy the portal at national facilities|["Portal Architecture test experience" event](https://indico.cells.es/event/249/overview)
+|WP5s|**PaN-learning platform**|Update the e-learning platform|Develop a library/aggregator of training content|[PaN-learning.org](https://pan-learning.org/)
 
 # Parallel work (facility-dependant)
-|Activity|PaNOSC|ExPaNDS|
+These activities have to be carried out at each facility for ExPaNDS and PaNOSC developments to remain sustainable.
+|WPs|Domain|Activities carried out in each facility|
 |-|-|-
-|FAIR data policy framework and consultation|WP2|WP2
-|Abstracting metadata catalogue|WP3|WP3
-|Abstracting data analysis pipelines|WP4|WP4
+|WP2s|**FAIR data policy**|Consult with the policy makers to adopt the recommendations from the FAIR data policy framework|
+|WP3s|**Metadata catalogues**|Evolve to community data catalogues (e.g. SciCat) and make them externally reachable|
+|WP4s|**Data analysis pipelines**|Make the data analysis FAIRer and externally reachable|
 
 # Extras
+_Work in progress_
 ## PaNOSC
 - VINYL (WP5)
 - Data transfer (WP6)
