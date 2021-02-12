@@ -6,10 +6,10 @@ Your landing page for ExPaNDS on the web and to the main internal communication 
 
 ## What is the difference between ExPaNDS and PaNOSC?
 Short answer: both want to make FAIR a reality for the Photon and Neutron communities in Europe and
-- ExPaNDS is a consortium of **National** Research Infrastructures (RIs) whereas
-- PaNOSC is a consortium of **European** RIs.
+- ExPaNDS is a consortium of **National Research Infrastructures** (NRIs) whereas
+- PaNOSC is a consortium of **European Research Infrastructures** (ESFRIs).
 
-Longer answer: see detailed mapping of activities in both projects [*under construction here*](./Mapping-ExPaNDS-and-PaNOSC-activites).
+Longer answer: see detailed mapping of activities in both projects [*under construction here*](./Mapping-ExPaNDS-and-PaNOSC-activities).
 
 ## What does FAIR mean?
 FAIR is a set of [principles](https://www.go-fair.org/fair-principles/) that describes the attributes data need to have to enable and enhance **reuse**, by humans and machines.
