@@ -1,1 +1,2 @@
-![](https://expands-eu.github.io/WP1-reporting/assets/images/Europe_flagmini.png) This project received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement #857641.
+<img src="https://expands-eu.github.io/WP1-reporting/assets/images/Europe_flagmini.png" alt="EU flag" style="float:left; width:8%"/>
+This project received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement #857641.
