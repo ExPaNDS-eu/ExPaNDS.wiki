@@ -16,6 +16,13 @@ FAIR is a set of [principles](https://www.go-fair.org/fair-principles/) that des
 It means **F**indable, **A**ccessible, **I**nteroperable and **R**eusable and is a prerequisite to open science.  
 *Source and more details: look for the recording of the FAIR for facilities workshop at t~10min in [the resources section of expands.eu](https://expands.eu/presentations/)*.
 
+## What is the EOSC and what are we bringing to it?
+The EOSC, the European Open Science Cloud, is the place to gather all data and data services available to European researchers in a unique [portal](https://eosc-portal.eu/). It builds on existing efforts from European science communities and horizontal infrastructures like EGI to share their data and tools in a trusted and federated way.
+
+ExPaNDS is extending the EOSC to its own communitites: the PaN national RIs staff and users. For them and for the wider EOSC community, we are making our data and associated data services available in a unified way.
+
+For more details, please see the [report from our dedicated workshop on EOSC](./Delivering-data-services-to-EOSC).
+
 ## Where is the description of work of the project?
 If you have access to the SharePoint, the latest version is [here](https://dlsltd.sharepoint.com/:f:/r/sites/GRA0046/Shared%20Documents/Project?csf=1&web=1&e=2fsDj7). If you don't have access to the SharePoint then make a request to `info at expands.eu`.
 
