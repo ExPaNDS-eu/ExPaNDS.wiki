@@ -72,6 +72,7 @@ The service provider then does a scheduled harvesting of the metadata using thes
 
 ### SciCat implementation
 ![](https://github.com/ExPaNDS-eu/ExPaNDS/blob/master/WP3/OAI-PMH-scicat-implementation-scheme.png)
+_Credits to Carlo_  
 #### From the SciCat _datacalogue_ to SciCat OAI-PMH exposure 
 Explaining the diagram above:
 1. Using _catanie_ the user decides what publication to publish.
