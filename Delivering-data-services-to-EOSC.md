@@ -1,22 +1,19 @@
-# How is ExPaNDS delivering its data services to PaNOSC and EOSC
+The report from our [workshop on how ExPaNDS is delivering its data services to PaNOSC and EOSC](https://indico.desy.de/event/29297/) is being published here. It is based on the content provided by the different speakers (see linked material in agenda above) and the following discussions.
 
-Report from our [workshop on EOSC](https://indico.desy.de/event/29297/) is being published here.
-
-Table of contents:  
+# Table of contents  
 :construction: 
 
-## OAI-PMH and its implementation for PaN data catalogues
-### OAI-PMH
+# OAI-PMH and its implementation for PaN data catalogues
+## OAI-PMH
 The Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH) is a low barrier mechanism for repository interoperability.
 * __OAI-PMH__: is a set of six verbs or services that are invoked within HTTP
 * __Data Providers__: are repositories that expose structured metadata via OAI-PMH. A network accessible server that can process the six OAI-PMH requests. (our facilities which implemented the OAI-PMH)
 * __Service Providers__: then make OAI-PMH service requests to harvest that metadata. (DataCite, B2FIND, OpenAIRE…)
 
-It enables to expose the metadata you have in your data catalogue in a standard way, and represents an easy way to integrate in B2FIND and OpenAIRE. It uses a predefined set of urls that can be invoked.
+It enables to expose the metadata you have in your data catalogue in a standard way, and represents an easy way to integrate in B2FIND and OpenAIRE. It uses a predefined set of urls that can be invoked. [Link to the OAI-PMH protocol specification](http://www.openarchives.org/OAI/openarchivesprotocol.html).
 
-Simplified diagram of what an OAI-PMH is:  
-_Credits to Carlo_  
-![](https://github.com/ExPaNDS-eu/ExPaNDS/blob/master/WP3/OAI-PMH-simplified-scheme.png)
+Simplified diagram of what OAI-PMH is:  
+![](https://media.githubusercontent.com/media/ExPaNDS-eu/ExPaNDS/master/WP3/assets/OAI-PMH-simplified-scheme.png)
 
 Definitions:
 * __Resource__: data collected during an experiment
@@ -56,7 +53,7 @@ List of the 6 OAI-PMH verbs and their meaning:
 
 The service provider then does a scheduled harvesting of the metadata using these urls.
 
-#### Status of ExPaNDS facilities towards a reachable OAI-PMH endpoint
+### Status of ExPaNDS facilities towards a reachable OAI-PMH endpoint
 | Facility | Data catalogue | Status of OAI-PMH endpoint | Link  |
 | -        | -              | -                          | -     |
 | ALBA     | ICAT           | In progress - next weeks
@@ -70,10 +67,15 @@ The service provider then does a scheduled harvesting of the metadata using thes
 | SOLEIL   |
 | ISIS     |
 
-### SciCat implementation
-![](https://github.com/ExPaNDS-eu/ExPaNDS/blob/master/WP3/OAI-PMH-scicat-implementation-scheme.png)
-_Credits to Carlo_  
-#### From the SciCat _datacalogue_ to SciCat OAI-PMH exposure 
+### Use by harvesters
+Harvesters regularly use the OAI-PMH endpoint to harvest the metadata and store it locally to make it available to the end user. There is no direct request from a user to the endpoint. B2FIND is harvesting e.g. 100 000s of metadata records every day. **Flow control** can be configured at the endpoint, meaning each facility can define how much you expose at a time (default: 50).
+
+## SciCat implementation
+### What is SciCat
+:construction: 
+
+### From the SciCat _datacalogue_ to SciCat OAI-PMH exposure 
+![](https://media.githubusercontent.com/media/ExPaNDS-eu/ExPaNDS/master/WP3/assets/OAI-PMH-scicat-implementation-scheme.png)
 Explaining the diagram above:
 1. Using _catanie_ the user decides what publication to publish.
 > Note: Having the SciCat front-end (_catanie_) is not required, _catamel_ endpoints can be called in any other way.  
@@ -89,12 +91,158 @@ Explaining the diagram above:
 > In case a new formatting will be required, e.g. DCAT, the SciCat OAI-PMH architecture requires to define a new XML mapper class to be added to the existing mappers and to expose it defining a new route. The XML formatting is thus quite flexible and scalable.  
 5. Such XML formatted publications can be consumed by B2FIND, OpenAIRE, etc. via their scheduled harvesting functionality.
 
-#### Step by step deployment of the SciCat OAI-PMH:
+### Step by step deployment of the SciCat OAI-PMH
 1. Clone the [SciCat OAI-PMH repository](https://github.com/SciCatProject/oai-provider-service).
 2. Customise the mongo connection parameters [here](https://github.com/SciCatProject/oai-provider-service/tree/master/production) to point to the mongoDB instance to use.
 3. Add the key value pair: `oaiProviderRoute: '$url:$port/Scicat/oai/Publication'` to the [`module.exports` map in the `config.local.js` file](https://github.com/SciCatProject/catamel/blob/develop/server/config.local.js-sample#L3-L44) of your catamel service deployment, using the url and port from (2).
 4. Run `npm install+node` or build the [Dockerfile](https://github.com/SciCatProject/oai-provider-service/blob/master/Dockerfile) image and run it.
 5. Restart the catamel service.
 
-### ICAT implementation 
+## ICAT implementation 
+### What is ICAT
+ICAT is a metadata catalogue for PaN facilities developed and maintained by the [ICAT project](https://icatproject.org/). The main component is an API layer on a relational database (RDBMS). Its main components are:
+* `icat.server`: main component, the metadata catalogue
+* `ids.server`: manages the storage, provides access (HTTP upload and download) to data files.
+* `topcat`: web user interface.
+
+Overview of the ICAT architecture:
+![ICAT architecture](https://media.githubusercontent.com/media/ExPaNDS-eu/ExPaNDS/master/WP3/assets/icat-components.png)
+
+
+### ICAT at PaN facilities
+#### Diversity of input
+PaN facilities using ICAT have a common database schema but it is used a bit differently. Different semantics in the entity classes present in the schema can be applied and different types of objects can also be used:
+* investigation: it is a proposal for some facilities, only a visit for others
+* study: not used at all except ISIS who is using it for proposals
+* dataset
+* data publication
+
+Which leads to a whole set of options in terms of data we would want to expose.
+
+#### Diversity of output
+If we want to expose our public datasets to whoever is interested to harvest and present these metadata records to the wider public, we may want to be able to comply with different schemas.
+For example, **DublinCore** is required by the OAI-PMH as the least common denominator that every endpoint must support and **DataCite** is required for OpenAIRE. And there will be other use cases in the future, because these schemas only cover the "bibliographic" metadata and not the "physical" metadata of the experiment (ex: the PaN search API).
+
+We need something flexible and configurable.
+
+### The ICAT component for OAI-PMH
+As an answer to these challenges, an **additional ICAT component** was developed at HZB to map metadata in the catalogue onto metadata standards requested by the harvesters using OAI-PMH. The latest release version of the OAI-PMH component `icat.oaipmh` can be found [here](https://repo.icatproject.org/site/icat/oaipmh/1.1.1/), with [detailed instructions](https://repo.icatproject.org/site/icat/oaipmh/1.1.1/installation.html) to install and download the component.
+
+It is designed as a new separate component and connects to the `icat.server` as a normal client via the standard API. To decide what objects are exposed to the ICAT OAI-PMH client, standard ICAT access rules are used.
+3 steps for the flexible mapping:
+1. In a configuration file, select the entity classes that shall be exposed, along with relevant attributes and related objects
+2. Out of that, `icat.oaipmh` generates an internal XML representation of this data using a one-to-one mapping from the ICAT schema
+3. Use XSLT (extended schema language translation) provided as a separate configuration file to generate the output from that internal XML representation, transforming it into whatever we expose, mapping to any metadata standard you want
+
+Example XSLT files for the most relevant cases (mapping generic ICAT investigation onto Dublin Core and DataCite e.g.) are provided as a starting point to write facility specific customised versions. Which means that ICAT-using facilities would only need to tweak the example XSLT files according to how they represent their data and would already be set, at least for Dublin Core and DataCite schemas.
+
+A practical example of a run.properties configuration file:
+```
+# The metadata formats to be supported
+metadataPrefixes   = oai_dc oai_datacite
+
+oai_dc.xslt        = /path/to/oai_dc.xslt
+oai_datacite.xslt  = /path/to/oai_datacite.xslt
+
+# Identifiers for metadata configuration
+data.configurations          = inv stud
+data.inv.metadataPrefixes    = oai_dc oai_datacite
+data.stud.metadataPrefixes   = oai_dc
+
+# Relevant data objects and properties
+data.inv.mainObject = Investigation
+data.inv.stringProperties = summary doi title
+data.inv.subPropertyLists = investigationUsers
+data.inv.investigationUsers.stringProperties = role
+data.inv.investigationUsers.subPropertyLists = user
+data.inv.investigationUsers.user.stringProperties = fullName givenName familyName orcidId affiliation
+```
+
+From this list, the internal XML representation will be created (step 2 above) and the right XSLT file will be used to generate the external XML file for that specific harvester (step 3 above). 
+
+#### Main features of the ICAT component
+* is separate, which means there is no need to change anything from the `icat.server` and it deploys in the same way as other components. 
+* support sets (which is important for OpenAIRE).
+* support selective harvesting by datestamps and by sets.
+* support flow control using `resumptionToken`.
+* no support for maintaining information about deleted records (deliberate).
+* configurable to disseminate any object class present in ICAT.
+* support multiple metadata formats by virtue of on-the-fly transformation using XSLT.
+* Completely stateless, doing everything “on the fly” during the request process.
+
+## Other data catalogues
+What about custom data catalogues?
+
+B2FIND produced training material to deploy an OAI-PMH on any catalogue: 
+1. Data catalogue to XML formatting 
+2. Exposing of the metadata to the OAI-PMH set of verbs
+
+Careful, this documentation is outdated but the principles are still valid: https://github.com/EUDAT-Training/B2FIND-Training
+
+
+# B2FIND and PaN
+## What is B2FIND
+B2FIND is an interdisciplinary discovery tool for research data, running since 2014.
+
+Useful links:
+- [B2FIND portal](http://b2find.eudat.eu)
+- [B2FIND guidelines for data provider](http://b2find.eudat.eu/guidelines/introduction.html)
+- [B2FIND in GitHub](https://github.com/EUDAT-B2FIND/md-ingestion)
+- [B2FIND metadata schema concordance](http://b2find.eudat.eu/guidelines/mapping.html)
+- [B2FIND classification for disciplines](https://github.com/EUDAT-B2FIND/md-ingestion/blob/master/etc/b2find_disciplines.json)
+
+It harvests communities, which in our case is a facility data catalogue, preferably via OAI-PMH because it offers good functionalities for harvesting but they also support REST APIs.
+
+Since recently, **all metadata in B2FIND is now also automatically in OpenAIRE**. 
+
+
+## Specifications for metadata
+### API to expose metadata
+- Option 1 (default): OAI-PMH  
+Having an OAI-PMH endpoint is a common goal set by ExPaNDS/PaNOSC facilities which is followed as a KPI. See [here](https://github.com/panosc-eu/panosc/wiki/Work-Packages-dashboards#wp3--data-catalog-services) for PaNOSC facilities and in [the table above](#Status-of-ExPaNDS-facilities-towards-a-reachable-OAI-PMH-endpoint) for ExPaNDS.
+
+- Option 2: PaN search API?  
+The PaN search API is not thought for this use case but more for an interactive search with a user. To be discussed.
+
+### Metadata standards and usage
+Refer to B2FIND's [guidelines for metadata mapping](http://b2find.eudat.eu/guidelines/mapping.html). The metadata schema used by B2FIND is almost exactly DataCite with a few expections. For example, it does not require the "Identifier" to be a DOI but accepts DOI, PID or even a url. It also has an additional element which is "Instrument".
+- Option 1 (default): DataCite
+- Option 2 (minimal): DublinCore
+- Option 3 (but not available yet): DCAT - it will be integrated in B2FIND in the frame of FAIRsFAIR
+- Option 4: Custom
+
+N.B: The metadata standard chosen can depend on the class of metadata we deliver, e.g. DataCite for publication data but DublinCore for raw data. 
+
+#### Linking a dataset to an instrument
+In DataCite there is a possibility to expose the instrument linked to a dataset, which can be relevant for PaN and which is in B2FIND's schema.
+
+Add a "**RelatedIdentifier**" with **relationType="IsCompiledBy"** to the dataset’s metadata, pointing to the PID of the instrument.
+
+N.B: Building a registry for PIDs for instruments is a dedicated task in the [DICE project](https://www.dice-eosc.eu/).
+
+#### Embargoed data
+In case our facility's data policy allows the publication of metadata during the embargo period, it may be desirable (and FAIR) to have it harvested as well.
+
+On a practical level, we then suggest to use **"Date"** with **dateType="Available"** for DataCite to indicate when the embargo period has ended or will end in the future.
+
+More explanation: DataCite metadata has the property "Date" defined as "Different dates relevant to the work". The semantic of that date is indicated with the subproperty "dateType". The types include, among others:
+- "Created" (the date the resource was put together), 
+- "Submitted" (the date the resource was submitted to the publisher), 
+- "Accepted" (the date the publisher accepted the resource), 
+- "Issued" (the date that the resource is published; DataCite uses this to indicate the date that the DOI has been minted), 
+- "Available" (the date the resource is made publicly available, the date the embargo period ends). 
+
+Thus, Date with dateType=Available is the designated way to indicate the end of embargo. It is possible to set this date in the future, if you mint a DOI for data that is still under embargo.
+
+_Reference: DataCite Metadata Working Group. (2021). DataCite Metadata Schema Documentation for the Publication and Citation of Research Data and Other Research Outputs. Version 4.4. DataCite e.V. https://doi.org/10.14454/3w3z-sa82 - Appendix 1 Controlled List Definitions, Table 6: Description of dateType._
+
+## The advantages of defining a PaN keyword
+
+As what is happening with [**EOSC-Nordic**](https://www.eosc-nordic.eu/), we have the possibility to integrate all ExPaNDS and PaNOSC facilities within one group in B2FIND and users will be able to narrow down search to that group. Different underlying mappings are still possible, it is quite transparent and easy to implement. 
+
+More details on the discovery and re-use of Nordic community specific data in EOSC can be found in [this deliverable](https://www.eosc-nordic.eu/kh-material/d5-1-discovery-and-re-use-of-nordic-community-specific-data-in-eosc/).
+
+For now among ExPaNDS facilities, only **PSI** is harvested, using DataCite schema.
+
+# OpenAIRE
 :construction: 
