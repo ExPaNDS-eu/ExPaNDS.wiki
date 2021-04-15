@@ -23,7 +23,7 @@ WP8/5|**Training**|Jointly organise training workshops<br>:mag:_KPI: number of s
 WP9/6|**Dissemination**|Jointly communicate, share events and news<br>:mag:_KPI: number of users meetings where ExPaNDS and/or PaNOSC is presented_|- [PaNOSC.eu](https://www.panosc.eu/news/)<br>- [ExPaNDS.eu](https://expands.eu/newsevents/)
 
 # Complementary work
-In the following activities, our two projects have a **different focus**, enabling a complementary of our results. Contributors from the two projects are also highly involved in each other's work to make sure the alignment is thorough.
+In the following activities, our two projects have a **different focus**, enabling a complementarity of our results. Contributors from the two projects are also highly involved in each other's work to make sure the alignment is thorough.
 WPs|Domain|PaNOSC focus|ExPaNDS focus|Links
 -|-|-|-|-
 WP2s|**Instrument DMPs**|Develop a PaN-ready Data Management Plan template|Demonstrate the added-value of the DMP template with use cases where it is implemented|
@@ -46,7 +46,7 @@ Project and WP|Domain|Extra activities|Interest for the other project|Links
 -|-|-|-|-
 ExPaNDS WP2|**FAIR data management**|Define what metadata is to be collected at each stage of an experimental lifecycle|Standardisation accross the whole PaN communities|[Metadata framework](https://doi.org/10.5281/zenodo.4312825)
 ExPaNDS WP2|**PID infrastructure**|- Define a common approach to PIDs accross facilities<br>- Provide guidelines for facilities who start from scratch|Standardisation accross the whole PaN communities|
-ExPaNDS WP2|**FAIR assessment**|- Define the FAIR assessment process applicable to our NRIs<br>- Act as a use case for community tools like F-UJI and/or CoreTrustSeal|Apply the FAIR assessment framework to PaN ESFRI<br>:mag:_KPI: level of FAIR maturity of participating facilities_|
+ExPaNDS WP2|**FAIR assessment**|- Define the FAIR assessment process applicable to our NRIs<br>- Act as a use case for community tools like F-UJI and/or CoreTrustSeal<br>:mag:_KPI: level of FAIR maturity of participating facilities_|Apply the FAIR assessment framework to PaN ESFRI|
 PaNOSC WP5|**Simulation**|:construction:|Offer PaNOSC simulation services to our NRIs users|:construction:
 PaNOSC WP6|**Data transfer**|:construction:|Use PaNOSC data transfer solution at our NRIs|:construction:
 PaNOSC WP6|**Cloud resources**|:construction:|:construction:|
