@@ -1,4 +1,4 @@
-The report from our [workshop on how ExPaNDS is delivering its data services to PaNOSC and EOSC](https://indico.desy.de/event/29297/) is being published here. It is based on the content provided by the different speakers (see linked material in agenda above) and the following discussions.
+The report from our [workshop on how ExPaNDS is delivering its data services to PaNOSC and EOSC](https://indico.desy.de/event/29297/) is being published here. It is based on the content provided by the different speakers (see linked material in agenda above) and the discussions that followed.
 
 # Table of contents  
 - [OAI-PMH and its implementation for PaN data catalogues](#oai-pmh-and-its-implementation-for-pan-data-catalogues)
