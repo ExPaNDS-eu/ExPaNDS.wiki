@@ -83,7 +83,7 @@ The service provider then does a scheduled harvesting of the metadata using thes
 | HZDR     |
 | MAX IV   | SciCat         | In place but no data yet   | 
 | PSI      | SciCat         | In place since 03.2021     | https://doi.psi.ch/oaipmh/oai?verb=Identify |
-| SOLEIL   |
+| SOLEIL   | SciCat         |
 | ISIS     |
 
 ### Use by harvesters
