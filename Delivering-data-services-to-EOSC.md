@@ -133,8 +133,8 @@ Overview of the ICAT architecture:
 PaN facilities using ICAT have a common database schema but it is used a bit differently. Different semantics in the entity classes present in the schema can be applied and different types of objects can also be used:
 * investigation: it is a proposal for some facilities, only a visit for others
 * study: not used at all except ISIS who is using it for proposals
-* dataset
-* data publication
+* dataset: usually represents a measurement within an investigation
+* data publication: not present in the ICAT schema yet, but there is a pending proposal for schema extension
 
 Which leads to a whole set of options in terms of data we would want to expose.
 
@@ -147,7 +147,7 @@ We need something flexible and configurable.
 ### The ICAT component for OAI-PMH
 As an answer to these challenges, an **additional ICAT component** was developed at HZB to map metadata in the catalogue onto metadata standards requested by the harvesters using OAI-PMH. The latest release version of the OAI-PMH component `icat.oaipmh` can be found [here](https://repo.icatproject.org/site/icat/oaipmh/1.1.1/), with [detailed instructions](https://repo.icatproject.org/site/icat/oaipmh/1.1.1/installation.html) to install and download the component.
 
-It is designed as a new separate component and connects to the `icat.server` as a normal client via the standard API. To decide what objects are exposed to the ICAT OAI-PMH client, standard ICAT access rules are used.
+It is designed as a new separate component and connects to the `icat.server` as a normal client via the standard API.
 3 steps for the flexible mapping:
 1. In a configuration file, select the entity classes that shall be exposed, along with relevant attributes and related objects
 2. Out of that, `icat.oaipmh` generates an internal XML representation of this data using a one-to-one mapping from the ICAT schema
@@ -188,6 +188,7 @@ From this list, the internal XML representation will be created (step 2 above) a
 * configurable to disseminate any object class present in ICAT.
 * support multiple metadata formats by virtue of on-the-fly transformation using XSLT.
 * Completely stateless, doing everything “on the fly” during the request process.
+* no access control in `icat.oaipmh`, use standard authorization rules in `icat.server` to control what `icat.oaipmh` as a client is allowed to see (and thus to disseminate).
 
 ## Other data catalogues
 What about custom data catalogues?
