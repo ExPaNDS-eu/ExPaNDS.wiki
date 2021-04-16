@@ -228,17 +228,22 @@ The PaN search API is not thought for this use case but more for an interactive 
 Refer to B2FIND's [guidelines for metadata mapping](http://b2find.eudat.eu/guidelines/mapping.html). The metadata schema used by B2FIND is almost exactly DataCite with a few expections. For example, it does not require the "Identifier" to be a DOI but accepts DOI, PID or even a url. It also has an additional element which is "Instrument".
 - Option 1 (default): DataCite
 - Option 2 (minimal): DublinCore
-- Option 3 (but not available yet): DCAT - it will be integrated in B2FIND in the frame of FAIRsFAIR
-- Option 4: Custom
+- Option 3 (but not available yet): DCAT - it will be integrated in B2FIND in the frame of FAIRsFAIR and may offer more possibilities - see the outcome of the use case being developed with Alejandra (STFC)
+- Option 4: Custom, on a case-by-case basis
 
 N.B: The metadata standard chosen can depend on the class of metadata we deliver, e.g. DataCite for publication data but DublinCore for raw data. 
 
+When DataCite standard can be used to "transport" additional information and B2FIND is aware of it, it will also be displayed. We just need to agree on where and how we declare this additional information. In the following paragraphs we give a few examples:
+
+#### Identifier that is not a DOI
+If we want to use the DataCite schema on data which does not have a DOI, it is possible with B2FIND, using **alternateIdentifier**.
+
 #### Linking a dataset to an instrument
-In DataCite there is a possibility to expose the instrument linked to a dataset, which can be relevant for PaN and which is in B2FIND's schema.
+In DataCite there is a possibility to expose the instrument linked to a dataset, which can be relevant for PaN and which is also in B2FIND's schema.
 
 Add a "**RelatedIdentifier**" with **relationType="IsCompiledBy"** to the dataset’s metadata, pointing to the PID of the instrument.
 
-N.B: Building a registry for PIDs for instruments is a dedicated task in the [DICE project](https://www.dice-eosc.eu/).
+N.B: Building a registry for PIDs for instruments is a dedicated task in the [DICE project](https://www.dice-eosc.eu/) where our PaN community will be involved, as an example user.
 
 #### Embargoed data
 In case our facility's data policy allows the publication of metadata during the embargo period, it may be desirable (and FAIR) to have it harvested as well.
