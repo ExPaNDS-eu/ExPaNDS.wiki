@@ -50,6 +50,7 @@ ExPaNDS WP2|**FAIR assessment**|- Define the FAIR assessment process applicable 
 PaNOSC WP5|**Simulation**|:construction:|Offer PaNOSC simulation services to our NRIs users|:construction:
 PaNOSC WP6|**Data transfer**|:construction:|Use PaNOSC data transfer solution at our NRIs|:construction:
 PaNOSC WP6|**Cloud resources**|:construction:|:construction:|
-PaNOSC WP6|**AAI integration**|:construction:|Standardisation accross the whole PaN communities|
+PaNOSC WP6|**AAI integration**|:construction:|Standardisation across the whole PaN communities|
 |PaNOSC WP7|**Sustainability**|Define cost models :construction:|:construction:|
+ExPaNDS WP6|**Outreach**|Dedicated European user meeting |:construction:
 
