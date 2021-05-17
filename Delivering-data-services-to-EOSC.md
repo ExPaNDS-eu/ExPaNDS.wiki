@@ -21,6 +21,13 @@ The report from our [workshop on how ExPaNDS is delivering its data services to 
 		- [Metadata standards and usage](#metadata-standards-and-usage)
 	- [The advantages of defining a PaN keyword](#the-advantages-of-defining-a-pan-keyword)
 - [OpenAIRE](#openaire)
+	- [What is OpenAIRE](#what-is-openaire)
+	- [PROVIDE dashboard](#provide-dashboard)
+		- [Validate](#validate)
+		- [Register](#register)
+		- [Measure](#measure)
+		- [Enrich](#enrich)
+	- [Community Gateway's](#community-gateways)
 
 # OAI-PMH and its implementation for PaN data catalogues
 ## OAI-PMH
@@ -270,4 +277,49 @@ More details on the discovery and re-use of Nordic community specific data in EO
 For now among ExPaNDS facilities, only **PSI** is harvested, using DataCite schema.
 
 # OpenAIRE
-:construction: 
+[Direct link to Andreas presentation](https://doi.org/10.5281/zenodo.4664037). The Bielefeld University Library is responsible for the data source integration in OpenAIRE since 2010, it has a long experience in harmonisation of metadata and metadata quality.
+
+## What is OpenAIRE
+OpenAIRE aggregates published metadata from all over the world, from more than 12,000 data sources, mainly on [OAI-PMH](http://www.openarchives.org/pmh/). There is "direct" harvesting from the data source itself or "indirect" harvest from aggregators like Microsoft Academic Graph, DataCite (without selection), CrossRef, also from aggregators like La Referencia and national aggregators. All this metadata is processed to produce the [**OpenAIRE research graph**](https://graph.openaire.eu/). In particular, metadata is:
+- **deduplicated**, while keeping all original metadata from each source but showing the richest version to the user,
+- **enriched** using [an open source full-text mining tools](https://github.com/openaire/iis) to find e.g. links to funders and projects.
+
+![](https://media.githubusercontent.com/media/ExPaNDS-eu/ExPaNDS/master/WP3/assets/openaire-repository-types.png)
+
+_Landscape of repositories and resource types in OpenAIRE_
+
+In the last years, Current Research Information Systems or [CRIS](https://en.wikipedia.org/wiki/Current_research_information_system) have become more and more important around the world. These repository types are also exposing [metadata](https://openaire-guidelines-for-cris-managers.readthedocs.io/en/v1.1.1/) for *projects*, *funders*, *patents*, *organization units*, and *equipment/instruments*.
+
+The OpenAIRE research graph itself is also open source, accessible as [DUMP](https://zenodo.org/communities/openaire-research-graph/) or via [API](https://develop.openaire.eu), and interlinks the available metadata whenever possible. The graph is the core element for other OpenAIRE services:
+- **OpenAIRE EXPLORE**: exploring metadata
+- **OpenAIRE CONNECT**: service for communities (see below)
+- **OpenAIRE DEVELOP**: APIs, e.g. this is how the participant portal of the European Commission is collecting metadata on publications
+- **OpenAIRE MONITOR**: monitoring observations about the metadata and more generally the evolution of open access and open science
+
+:warning: Data sources in OpenAIRE are also exposed as **EOSC data sources**.
+
+## PROVIDE dashboard
+For directly harvested, registered sources managers, OpenAIRE offers a dashboard, called the PROVIDE dashboard. This dashboard and the control over our metadata are the two main arguments for our facilities data repositories to register as OpenAIRE providers (and not only have our metadata appear in OpenAIRE thanks to B2FIND). 
+
+### Validate
+OpenAIRE provides a service to validate data sources, checking it is exposing its contents using global standards. [All the documentation is available here](https://guidelines.openaire.eu/).
+
+Until 2018, only Open Access records were harvested by OpenAIRE but since the new [Content Acquisition policy](https://www.openaire.eu/data-acquisition-policy) \[[10.5281/zenodo.1446408](https://doi.org/10.5281/zenodo.1446408)\], both Open Access and non-Open Access material are included. It still only accepts published research outputs though.
+
+### Register
+If validation (via OAI-PMH for data sources) succeeds, the repository can be registered for regular aggregation and indexing in OpenAIRE.
+_Note: The registration process is in internal discussions about CRIS systems, to see how to integrate them in a more efficient way. OpenAIRE is collaborating with [euroCRIS](https://www.eurocris.org/) on this topic._
+
+### Measure
+Once registered, the repository manager has access to aggregated usage statistics, in a nicely wrapped user interface. We can also have access to the log of the last harvesting, the number of records harvested, which version is currently in the OpenAIRE graph (the "indexed version").
+
+### Enrich
+And last but not least, the repository manager gets access to OpenAIRE's metadata improvement tools. There are 2 groups of events:
+- **more information** about your record: the dashboard shows what differs between your repository and the other data sources found,
+- **missing information** in your repository: e.g. OpenAIRE found another PID linked to a particular record and will suggest you to add it. Additional links to other research outputs is currently in development. 
+
+There is an API to collect the information from this "broker", so automatical updates of our repositories can be triggered. This can be very useful for a repository manager.
+
+
+## Community Gateway's
+In **OpenAIRE CONNECT**, there are currently 10 curated communities. The service gathers the output of the OpenAIRE research graph for all records relevant to these specific communities. It can also link to other existing communities in, e.g. Zenodo. OpenAIRE *[Community Calls](https://www.openaire.eu/provide-community-calls)* take place every first Wednesday of the month.
