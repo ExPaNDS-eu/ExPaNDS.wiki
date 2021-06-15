@@ -22,4 +22,4 @@ For the work-packages lists, you can automatically subscribe sending an empty ma
 For all details on mailing lists, visit [this dedicated wiki page](https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Mailing-lists).
 
 ## How to connect to the Photon and Neutron chat facility?
-We also have a chat facility for all ExPaNDS and PaNOSC contributors to exchange directly and in a more agile environment than e-mails. You will receive the invitation link to [panosc.slack.com](https://panosc.slack.com) in your welcome message to `all at expands.eu`. In case of doubt, just send a mail to `info at expands.eu` and we will send it again.
+We also have a chat facility for all ExPaNDS and PaNOSC contributors to exchange directly and in a more agile environment than e-mails. If you have not received the invitation to join [panosc.slack.com](https://panosc.slack.com) yet, please remind us to add you, sending a mail to `info at expands.eu`.
