@@ -37,7 +37,7 @@ These activities have to be carried out **at each facility** for ExPaNDS and PaN
 WPs|Domain|Activities carried out in each facility
 -|-|-
 WP2s|**FAIR data policy**|Consult with the policy makers to adopt the recommendations from the FAIR data policy framework
-WP3s|**Metadata catalogues**|Evolve to community data catalogues (e.g. SciCat) and make them externally reachable<br>:mag:_KPI: number of facility Data Catalogues with the OAI-PMH protocol to allow harvesting into OpenAIRE_ 
+WP3s|**Metadata catalogues**|Evolve to community data catalogues (e.g. ICAT and SciCat) and make them externally reachable<br>:mag:_KPI: number of facility Data Catalogues with the OAI-PMH protocol to allow harvesting into OpenAIRE_ 
 WP4s|**Data analysis pipelines**|Make the data analysis FAIRer and externally reachable
 
 # Extras
