@@ -17,9 +17,9 @@ WPs|Domain|Common activities|Links
 WP1s|**Risk analysis**|- Align methodology for assessment and monitoring of project risks<br>- Review common risks together|- [PaNOSC risk register](https://tinyurl.com/PaNOSC-risks)<br>- [ExPaNDS risk register](https://tinyurl.com/ExPaNDS-risks)
 WP1s|**Project DMP**|- Share initial Data Management Plans and evolutions<br>- Consult on handling of personal data|- [PaNOSC DMP](https://github.com/panosc-eu/panosc/tree/master/Submitted%20Deliverables/D1.2%20Data%20Management%20Plan)<br>- [ExPaNDS DMP](https://doi.org/10.5281/zenodo.3672926)
 WP3s|**Common search API**|Develop together the search API to be used by all PaN facilities (meta)data catalogues<br>:mag:_KPI: number of facilities offering a PaN catalogue search endpoint_|[PaNOSC WP3 / Search API](https://confluence.panosc.eu/display/wp3/Search+API)
-WP6/1|**EOSC integration**|Align with EOSC interoperability framework|
-WP7/1|**Sustainability**|Converge on the sustainability policies applied to the technical WPs|[ExPaNDS sustainability policy](https://doi.org/10.5281/zenodo.3715279)|
-WP8/5|**Training**|Jointly organise training workshops<br>:mag:_KPI: number of staff participating in training workshops_|- FAIR workshop<br>- Train the trainers workshop
+WP6/1|**EOSC integration**|Align with EOSC interoperability framework and onboard PaN services into the EOSC Portal|- [PaNOSC Software Catalogue](https://marketplace.eosc-portal.eu/services/panosc-software-catalogue)<br>- [PaN-learning.org](https://marketplace.eosc-portal.eu/services/pan-learning-org-is-a-e-learning-platform-specifically-designed-to-provide-training-for-users-of-photon-and-neutron-sources)<br>- [PaN notebook](https://marketplace.eosc-portal.eu/services/pan-notebook)
+WP7/1|**Sustainability**|Converge on the sustainability policies applied to the technical WPs outputs|[ExPaNDS sustainability policy](https://doi.org/10.5281/zenodo.3715279)|
+WP8/5|**Training**|Jointly organise training workshops<br>:mag:_KPI: number of staff participating in training workshops_|- FAIR workshop<br>- Train the trainers workshop<br>- Workshop on EOSC
 WP9/6|**Dissemination**|Jointly communicate, share events and news<br>:mag:_KPI: number of users meetings where ExPaNDS and/or PaNOSC is presented_|- [PaNOSC.eu](https://www.panosc.eu/news/)<br>- [ExPaNDS.eu](https://expands.eu/newsevents/)
 
 # Complementary work
@@ -28,9 +28,9 @@ WPs|Domain|PaNOSC focus|ExPaNDS focus|Links
 -|-|-|-|-
 WP2s|**Instrument DMPs**|Develop a PaN-ready Data Management Plan template|Demonstrate the added-value of the DMP template with use cases where it is implemented|
 WP2s|**Data policy framework**|Update the PaNdata policy to make it FAIR aware|Abstract the PaNOSC data policy framework to higher level principles to make it compatible with national policies|- [PaNOSC data policy framework](https://doi.org/10.5281/zenodo.3862701)<br>- [ExPaNDS extended data policy framework](https://doi.org/10.5281/zenodo.4014811)
-WP3s|**PaN Ontologies**|Propose new definitions to NeXus<br>:mag:_KPI: number of facilities represented in the [NeXus advisory committee](https://www.nexusformat.org/NIAC.html)_|- Define an ontology for PaN techniques<br>- Develop a script to assign PIDs to NeXus terms, making them FAIRer|
+WP3s|**PaN Ontologies**|Propose new definitions to NeXus<br>:mag:_KPI: number of facilities represented in the [NeXus advisory committee](https://www.nexusformat.org/NIAC.html)_|- Define an ontology for PaN techniques<br>- Develop a script to assign PIDs to NeXus terms, making them FAIRer|- [PaN ontologies](https://doi.org/10.5281/zenodo.4806026)
 WP4s|**PaN portal**|Develop a portal for single entry point to all PaN data catalogues and services|Deploy the portal at national facilities<br>:mag:_KPI: number of facilities deploying the PaN portal_|["Portal Architecture test experience" event](https://indico.cells.es/event/249/overview)
-WP5s|**PaN-learning platform**|Update and add features to the neutron e-learning platform<br>:mag:_KPI: number of courses/modules created using the E-learning platform_|Develop a library/aggregator of training content<br>:mag:_KPI: number of entries in the training catalogue_|[PaN-learning.org](https://pan-learning.org/)
+WP5s|**PaN-learning platform**|Update and add features to the neutron e-learning platform<br>:mag:_KPI: number of courses/modules created using the E-learning platform_|Develop a library/aggregator of training content<br>:mag:_KPI: number of entries in the training catalogue_|- [PaN E-learning](https://pan-learning.org/)<br>- [PaN training catalogue](https://pan-training.hzdr.de/)
 
 # Parallel work (facility-dependant)
 These activities have to be carried out **at each facility** for ExPaNDS and PaNOSC developments to remain sustainable.
@@ -45,12 +45,12 @@ The following activities are **additional features** in the description of work 
 Project and WP|Domain|Extra activities|Interest for the other project|Links
 -|-|-|-|-
 ExPaNDS WP2|**FAIR data management**|Define what metadata is to be collected at each stage of an experimental lifecycle|Standardisation accross the whole PaN communities|[Metadata framework](https://doi.org/10.5281/zenodo.4312825)
-ExPaNDS WP2|**PID infrastructure**|- Define a common approach to PIDs accross facilities<br>- Provide guidelines for facilities who start from scratch|Standardisation accross the whole PaN communities|
+ExPaNDS WP2|**PID infrastructure**|- Define a common approach to PIDs across facilities<br>- Provide guidelines for facilities who start from scratch|Standardisation across the whole PaN communities|
 ExPaNDS WP2|**FAIR assessment**|- Define the FAIR assessment process applicable to our NRIs<br>- Act as a use case for community tools like F-UJI and/or CoreTrustSeal<br>:mag:_KPI: level of FAIR maturity of participating facilities_|Apply the FAIR assessment framework to PaN ESFRI|
-PaNOSC WP5|**Simulation**|:construction:|Offer PaNOSC simulation services to our NRIs users|:construction:
-PaNOSC WP6|**Data transfer**|:construction:|Use PaNOSC data transfer solution at our NRIs|:construction:
-PaNOSC WP6|**Cloud resources**|:construction:|:construction:|
-PaNOSC WP6|**AAI integration**|:construction:|Standardisation across the whole PaN communities|
-|PaNOSC WP7|**Sustainability**|Define cost models :construction:|:construction:|
-ExPaNDS WP6|**Outreach**|Dedicated European user meeting |:construction:
+PaNOSC WP5|**Simulation**|Develop the Virtual Neutron and X-ray Laboratory to simulate and model neutron and photon sources|Offer PaNOSC simulation services to our NRIs users|[ViNYL](https://github.com/PaNOSC-ViNYL)
+PaNOSC WP6|**Data transfer**|- Demonstrate the use of OneData for transparent data transfer for users using PaN services<br>- Demonstrate the use of Globus for user-driven data transfer|Use harmonised data transfer solutions across PaN|:construction:
+PaNOSC WP6|**Cloud resources**|Offer cloud resources through the EGI FedCloud for several PaN use cases|:construction:|
+PaNOSC WP6|**AAI integration**|Integrate UmbrellaID into EduTeams and make it the standard AAI for PaN services|Standardisation across the whole PaN communities|
+|PaNOSC WP7|**Sustainability**|Define cost models and business models for the main PaNOSC outputs to be sustained after the projects|Contribute to the maintenance of community tools and benefit from their sustainability|
+ExPaNDS WP6|**Outreach**|2x dedicated European user meetings|:construction:
 
