@@ -36,7 +36,7 @@ WP5s|**PaN-learning platform**|Update and add features to the neutron e-learning
 These activities have to be carried out **at each facility** for ExPaNDS and PaNOSC developments to remain sustainable.
 WPs|Domain|Activities carried out in each facility
 -|-|-
-WP2s|**FAIR data policy**|Consult with the policy makers to adopt the recommendations from the FAIR data policy framework
+WP2s|**FAIR data policy**|Consult with the policy makers to consider the recommendations from the FAIR data policy framework
 WP3s|**Metadata catalogues**|Evolve to community data catalogues (e.g. ICAT and SciCat) and make them externally reachable<br>:mag:_KPI: number of facility Data Catalogues with the OAI-PMH protocol to allow harvesting into OpenAIRE_ 
 WP4s|**Data analysis pipelines**|Make the data analysis FAIRer and externally reachable
 
@@ -46,7 +46,7 @@ Project and WP|Domain|Extra activities|Interest for the other project|Links
 -|-|-|-|-
 ExPaNDS WP2|**FAIR data management**|Define what metadata is to be collected at each stage of an experimental lifecycle|Standardisation accross the whole PaN communities|[Metadata framework](https://doi.org/10.5281/zenodo.4312825)
 ExPaNDS WP2|**PID infrastructure**|- Define a common approach to PIDs across facilities<br>- Provide guidelines for facilities who start from scratch|Standardisation across the whole PaN communities|
-ExPaNDS WP2|**FAIR assessment**|- Define the FAIR assessment process applicable to our NRIs<br>- Act as a use case for community tools like F-UJI and/or CoreTrustSeal<br>:mag:_KPI: level of FAIR maturity of participating facilities_|Apply the FAIR assessment framework to PaN ESFRI|
+ExPaNDS WP2|**FAIR assessment**|- Survey available FAIR assessment tools and assess their applicability to PaN<br>- Lead an open self-assessment exercise of the NRIs against these schemes<br>:mag:_KPI: level of FAIR maturity of participating facilities_|Apply the FAIR assessment framework to PaN ESFRI|[FAIRsFAIR's F-UJI](https://github.com/pangaea-data-publisher/fuji)
 PaNOSC WP5|**Simulation**|Develop the Virtual Neutron and X-ray Laboratory to simulate and model neutron and photon sources|Offer PaNOSC simulation services to our NRIs users|[ViNYL](https://github.com/PaNOSC-ViNYL)
 PaNOSC WP6|**Data transfer**|- Demonstrate the use of OneData for transparent data transfer for users using PaN services<br>- Demonstrate the use of Globus for user-driven data transfer|Use harmonised data transfer solutions across PaN|:construction:
 PaNOSC WP6|**Cloud resources**|Offer cloud resources through the EGI FedCloud for several PaN use cases|:construction:|
