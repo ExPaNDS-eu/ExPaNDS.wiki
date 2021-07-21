@@ -29,7 +29,7 @@ WPs|Domain|PaNOSC focus|ExPaNDS focus|Links
 WP2s|**Instrument DMPs**|Develop a PaN-ready Data Management Plan template|Demonstrate the added-value of the DMP template with use cases where it is implemented|
 WP2s|**Data policy framework**|Update the PaNdata policy to make it FAIR aware|Abstract the PaNOSC data policy framework to higher level principles to make it compatible with national policies|- [PaNOSC data policy framework](https://doi.org/10.5281/zenodo.3862701)<br>- [ExPaNDS extended data policy framework](https://doi.org/10.5281/zenodo.4014811)
 WP3s|**PaN Ontologies**|Propose new definitions to NeXus<br>:mag:_KPI: number of facilities represented in the [NeXus advisory committee](https://www.nexusformat.org/NIAC.html)_|- Define an ontology for PaN techniques<br>- Develop a script to assign PIDs to NeXus terms, making them FAIRer|- [PaN ontologies](https://doi.org/10.5281/zenodo.4806026)
-WP4s|**PaN portal**|Develop a portal for single entry point to all PaN data catalogues and services|Deploy the portal at national facilities<br>:mag:_KPI: number of facilities deploying the PaN portal_|["Portal Architecture test experience" event](https://indico.cells.es/event/249/overview)
+WP4s|**PaN portal**|Develop a portal for single entry point to all PaN data catalogues and services|Deploy the PaN portal at national facilities wherever possible (OpenStack infrastructure in place)<br>:mag:_KPI: number of facilities deploying the PaN portal_|["Portal Architecture test experience" event](https://indico.cells.es/event/249/overview)
 WP5s|**PaN-learning platform**|Update and add features to the neutron e-learning platform<br>:mag:_KPI: number of courses/modules created using the E-learning platform_|Develop a library/aggregator of training content<br>:mag:_KPI: number of entries in the training catalogue_|- [PaN E-learning](https://pan-learning.org/)<br>- [PaN training catalogue](https://pan-training.hzdr.de/)
 
 # Parallel work (facility-dependant)
@@ -38,7 +38,7 @@ WPs|Domain|Activities carried out in each facility
 -|-|-
 WP2s|**FAIR data policy**|Consult with the policy makers to consider the recommendations from the FAIR data policy framework
 WP3s|**Metadata catalogues**|Evolve to community data catalogues (e.g. ICAT and SciCat) and make them externally reachable<br>:mag:_KPI: number of facility Data Catalogues with the OAI-PMH protocol to allow harvesting into OpenAIRE_ 
-WP4s|**Data analysis pipelines**|Make the data analysis FAIRer and externally reachable
+WP4s|**Data analysis pipelines**|- Make the data analysis pipelines FAIRer and externally reachable<br>- Expose them to the EOSC via the PaN portal or directly
 
 # Extras
 The following activities are **additional features** in the description of work of only one project but that can benefit both projects. Any contribution from the second project is thus in-kind but however can be very beneficial. For example, ExPaNDS partners are highly involved in PaNOSC tasks on data transfer and AAI because these two topics are very important to our facilities too. 
