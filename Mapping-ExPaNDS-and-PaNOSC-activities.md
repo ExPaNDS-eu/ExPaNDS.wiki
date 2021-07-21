@@ -21,6 +21,8 @@ WP6/1|**EOSC integration**|Align with EOSC interoperability framework and onboar
 WP7/1|**Sustainability**|Converge on the sustainability policies applied to the technical WPs outputs|[ExPaNDS sustainability policy](https://doi.org/10.5281/zenodo.3715279)|
 WP8/5|**Training**|Jointly organise training workshops<br>:mag:_KPI: number of staff participating in training workshops_|- FAIR workshop<br>- Train the trainers workshop<br>- Workshop on EOSC
 WP9/6|**Dissemination**|Jointly communicate, share events and news<br>:mag:_KPI: number of users meetings where ExPaNDS and/or PaNOSC is presented_|- [PaNOSC.eu](https://www.panosc.eu/news/)<br>- [ExPaNDS.eu](https://expands.eu/newsevents/)
+WP6/WP3|**Cloud resources**|Offer cloud resources through the EGI FedCloud for several PaN use cases|- [ExPaNDS Ontology](https://ontoportal.egi.eu/)<br>- [PaNOSC Jupyter notebooks for data analytics](https://notebooks-panosc.fedcloud-tf.fedcloud.eu/hub/login)
+WP8/WP5|**On demand e-learning platform**|Provision of adhoc e-learning platform on the EGI infrastructure with additional capacity during training peaks| 
 
 # Complementary work
 In the following activities, our two projects have a **different focus**, enabling a complementarity of our results. Contributors from the two projects are also highly involved in each other's work to make sure the alignment is thorough.
@@ -50,8 +52,7 @@ ExPaNDS WP2|**FAIR assessment**|- Survey available FAIR assessment tools and ass
 ExPaNDS WP4|**Testing framework**|Define a framework to check the analysis pipelines work properly against the reference use cases|Apply the testing framework to the PaN ESFRI pipelines|[Demo project for Jupyter](https://gitlab.com/MAXIV-SCISW/JUPYTERHUB/jupyter-notebook-validation/)
 PaNOSC WP5|**Simulation**|Develop the Virtual Neutron and X-ray Laboratory to simulate and model neutron and photon sources|Offer PaNOSC simulation services to our NRIs users|[ViNYL](https://github.com/PaNOSC-ViNYL)
 PaNOSC WP6|**Data transfer**|- Demonstrate the use of OneData for transparent data transfer for users using PaN services<br>- Demonstrate the use of Globus for user-driven data transfer|Use harmonised data transfer solutions across PaN|[PaNOSC OneData](https://onezone-panosc.egi.eu/ozw/onezone/i#/login)
-PaNOSC WP6|**Cloud resources**|Offer cloud resources through the EGI FedCloud for several PaN use cases|:construction:|
-PaNOSC WP6|**AAI integration**|Integrate UmbrellaID into EduTeams and make it the standard AAI for PaN services|Standardisation across the whole PaN communities|
+PaNOSC WP6|**AAI integration**|- Integrate UmbrellaID into EduTeams and make it the standard AAI for PaN services<br>- Integrate UmbrellaID with EGI Check-in|Standardisation across the whole PaN communities|
 |PaNOSC WP7|**Sustainability**|Define cost models and business models for the main PaNOSC outputs to be sustained after the projects|Contribute to the maintenance of community tools and benefit from their sustainability|
 ExPaNDS WP6|**Outreach**|2x dedicated European user meetings|:construction:
 
