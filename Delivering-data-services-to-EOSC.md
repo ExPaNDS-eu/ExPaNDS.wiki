@@ -80,16 +80,16 @@ List of the 6 OAI-PMH verbs and their meaning:
 The service provider then does a scheduled harvesting of the metadata using these urls.
 
 ### Status of ExPaNDS facilities towards a reachable OAI-PMH endpoint
-| Facility | Data catalogue | Status of OAI-PMH endpoint | Link  |
-| -        | -              | -                          | -     |
+| Facility | Data catalogue | Status of OAI-PMH endpoint   | Link  |
+| -        | -              | -                            | -     |
 | ALBA     | ICAT           | In progress - next weeks
 | DESY     | Custom         | Not planned yet
-| Diamond  | ICAT           | In progress - target date? |
+| Diamond  | ICAT           | In progress - target date?   |
 | Elettra  |
-| HZB      | ICAT           | In progress - target date? |
-| HZDR     |
-| MAX IV   | SciCat         | In place but no data yet   | 
-| PSI      | SciCat         | In place since 03.2021     | https://doi.psi.ch/oaipmh/oai?verb=Identify |
+| HZB      | ICAT           | In progress - target date?   |
+| HZDR     | Invenio        | In place - records available | https://rodare.hzdr.de/oai2d?verb=Identify 
+| MAX IV   | SciCat         | In place but no data yet     | 
+| PSI      | SciCat         | In place since 03.2021       | https://doi.psi.ch/oaipmh/oai?verb=Identify |
 | SOLEIL   | SciCat         |
 | ISIS     |
 
