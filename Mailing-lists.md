@@ -1,4 +1,5 @@
 Find here all you need to know about ExPaNDS' mailing lists. For privacy reasons, the members of each list are however not public, but you can find them in SharePoint's "ExPaNDS who's who.xlsx" file [to be found in this folder](https://dlsltd.sharepoint.com/:f:/r/sites/GRA0046/Shared%20Documents/General?csf=1&web=1&e=SgJGmU).
+
 ## General purpose
 
 |List address|Purpose|Recipients|Who can send messages|How to unsubscribe*
@@ -15,11 +16,13 @@ Work packages mailing lists are **public lists** (everyone can send messages) an
 |List address|Purpose|Recipients|How to subscribe|How to unsubscribe
 |-|-|-|-|-
 |:mailbox:`wp1 at expands.eu`|Information on **management and sustainability** for the project|All ~10 people involved in WP1|:email:`wp1-expands.eu-subscribe at desy.de`|:email:`wp1-expands.eu-unsubscribe at desy.de`
-|:mailbox:`wp2 at expands.eu`|Information and discussion on **FAIR** related tasks|All ~20 people involved in WP2|:email:`wp2-expands.eu-subscribe at desy.de`|:email:`wp2-expands.eu-unsubscribe at desy.de`
-|:mailbox:`wp3 at expands.eu`|Information and discussion on **data catalogues** related tasks|All ~60 people involved in WP3 (list merged with PaNOSC's)|:email:`wp3-expands.eu-subscribe at desy.de`|:email:`wp3-expands.eu-unsubscribe at desy.de`
-|:mailbox:`wp4 at expands.eu`|Information and discussion on **data analysis** related tasks|All ~40 people involved in WP4|:email:`wp4-expands.eu-subscribe at desy.de`|:email:`wp4-expands.eu-unsubscribe at desy.de`
+|:mailbox:`wp2 at expands.eu`|Information and discussion on **FAIR** related tasks|All ~30 people involved in WP2|:email:`wp2-expands.eu-subscribe at desy.de`|:email:`wp2-expands.eu-unsubscribe at desy.de`
+|:mailbox:`wp3 at expands.eu`|Information and discussion on **data catalogues** related tasks|All ~70 people involved in WP3 (list merged with PaNOSC's)|:email:`wp3-expands.eu-subscribe at desy.de`|:email:`wp3-expands.eu-unsubscribe at desy.de`
+|:mailbox:`task3.45 at expands.eu`|Sub-group dedicated to data catalogues implementation|All ~ people involved in tasks 3.4 and 3.5|:email:`task3.45-expands.eu-subscribe at desy.de`|:email:`task3.45-expands.eu-unsubscribe at desy.de`
+|:mailbox:`wp4 at expands.eu`|Information and discussion on **data analysis** related tasks|All ~50 people involved in WP4|:email:`wp4-expands.eu-subscribe at desy.de`|:email:`wp4-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp5 at expands.eu`|Information and discussion on **training** related tasks|All ~20 people involved in WP5|:email:`wp5-expands.eu-subscribe at desy.de`|:email:`wp5-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp6 at expands.eu`|Information on **communication and outreach** for the project|All ~10 people involved in WP6|:email:`wp6-expands.eu-subscribe at desy.de`|:email:`wp6-expands.eu-unsubscribe at desy.de`
+
 ## Boards
 Boards mailing lists are **private lists** and sending a message is moderated for non-subscribers. Subscription is restricted to board members, so please mention any change of board members to the project manager. Current members are identified in SharePoint's "ExPaNDS who's who.xlsx" file [to be found in this folder](https://dlsltd.sharepoint.com/:f:/r/sites/GRA0046/Shared%20Documents/General?csf=1&web=1&e=SgJGmU).
 |List address|Purpose|Recipients|How to unsubscribe
@@ -27,7 +30,8 @@ Boards mailing lists are **private lists** and sending a message is moderated fo
 |:mailbox:`cb at expands.eu`|Collaboration discussion between ExPaNDS partners representatives|~20 **Collaboration Board** members|:email:`cb-expands.eu-unsubscribe at desy.de`
 |:mailbox:`eb at expands.eu`|Project management discussion between ExPaNDS WP leaders|~20 **Executive Board** members|:email:`eb-expands.eu-unsubscribe at desy.de`
 |:mailbox:`elg at expands.eu`|Liaison with EOSC secretariat and other 5b projects|~5 **EOSC Liaison Group** members|:email:`elg-expands.eu-unsubscribe at desy.de`
-|:mailbox:`tcb at expands.eu`|Technical discussion between ExPaNDS partners representatives|~12 **Technical Coordination Board** members|:email:`tcb-expands.eu-unsubscribe at desy.de`
+|:mailbox:`tcb at expands.eu`|Technical discussion between ExPaNDS partners representatives|~10 **Technical Coordination Board** members|:email:`tcb-expands.eu-unsubscribe at desy.de`
+
 ## Legal and finances
 Subscription to these lists is restricted to legal and financial contacts of ExPaNDS partners, as they are identified in the EU portal. The protection of personal data in ExPaNDS is explained in the [POPD requirements](https://dlsltd.sharepoint.com/:b:/r/sites/GRA0046/Shared%20Documents/Deliverables/Confidential/7.1%20Protection%20of%20Personal%20Data%20Requirement%20No1.pdf?csf=1&web=1&e=r4ZRio).
 |List address|Purpose|Recipients|Who can send messages|How to unsubscribe
