@@ -9,7 +9,7 @@ Short answer: both want to make FAIR a reality for the Photon and Neutron commun
 - ExPaNDS is a consortium of **National Research Infrastructures** (NRIs) whereas
 - PaNOSC is a consortium of **European Research Infrastructures** (ESFRIs).
 
-Longer answer: see detailed mapping of activities in both projects [*under construction here*](./Mapping-ExPaNDS-and-PaNOSC-activities).
+Longer answer: see [detailed mapping of activities in both projects](./Mapping-ExPaNDS-and-PaNOSC-activities).
 
 ## What does FAIR mean?
 FAIR is a set of [principles](https://www.go-fair.org/fair-principles/) that describes the attributes data need to have to enable and enhance **reuse**, by humans and machines.
