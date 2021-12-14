@@ -85,7 +85,7 @@ The service provider then does a scheduled harvesting of the metadata using thes
 | ALBA     | ICAT           | In progress - next weeks
 | DESY     | Custom         | Not planned yet
 | Diamond  | ICAT           | In progress - target date?   |
-| Elettra  |
+| Elettra  | ICAT           |
 | HZB      | ICAT           | In progress - target date?   |
 | HZDR     | Invenio        | In place - records available | https://rodare.hzdr.de/oai2d?verb=Identify 
 | MAX IV   | SciCat         | In place but no data yet     | 
@@ -273,8 +273,6 @@ _Reference: DataCite Metadata Working Group. (2021). DataCite Metadata Schema Do
 As what is happening with [**EOSC-Nordic**](https://www.eosc-nordic.eu/), we have the possibility to integrate all ExPaNDS and PaNOSC facilities within one group in B2FIND and users will be able to narrow down search to that group. Different underlying mappings are still possible, it is quite transparent and easy to implement. 
 
 More details on the discovery and re-use of Nordic community specific data in EOSC can be found in [this deliverable](https://www.eosc-nordic.eu/kh-material/d5-1-discovery-and-re-use-of-nordic-community-specific-data-in-eosc/).
-
-For now among ExPaNDS facilities, only **PSI** is harvested, using DataCite schema.
 
 # OpenAIRE
 [Direct link to Andreas presentation](https://doi.org/10.5281/zenodo.4664037). The Bielefeld University Library is responsible for the data source integration in OpenAIRE since 2010, it has a long experience in harmonisation of metadata and metadata quality.
