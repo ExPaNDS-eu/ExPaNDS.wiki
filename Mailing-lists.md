@@ -12,7 +12,7 @@ You should be subscribed to the all-expands.eu mailing list as soon as you join 
 *Unsubscribing to ExPaNDS mailing lists is very easy and you can do it yourself, sending an empty email to the address provided in the 'How to unsubscribe' columns in this page.
 
 ## Work Packages
-Work packages mailing lists are **public lists** (everyone can send messages) and set to **automatically accept new subscribers**. You can subscribe sending an empty email to the address provided in the 'How to subscribe' column. FYI, they are currently mostly used within WP2, WP3 and WP4. 
+Work packages mailing lists are **public lists** (everyone can send messages) and, with the exception of WP5, set to **automatically accept new subscribers**. You can subscribe sending an empty email to the address provided in the 'How to subscribe' column. FYI, they are currently mostly used within WP2, WP3 and WP4. 
 |List address|Purpose|Recipients|How to subscribe|How to unsubscribe
 |-|-|-|-|-
 |:mailbox:`wp1 at expands.eu`|Information on **management and sustainability** for the project|All ~10 people involved in WP1|:email:`wp1-expands.eu-subscribe at desy.de`|:email:`wp1-expands.eu-unsubscribe at desy.de`
@@ -20,7 +20,7 @@ Work packages mailing lists are **public lists** (everyone can send messages) an
 |:mailbox:`wp3 at expands.eu`|Information and discussion on **data catalogues** related tasks|All ~70 people involved in WP3 (list merged with PaNOSC's)|:email:`wp3-expands.eu-subscribe at desy.de`|:email:`wp3-expands.eu-unsubscribe at desy.de`
 |:mailbox:`task3.45 at expands.eu`|Sub-group dedicated to data catalogues implementation|All ~ people involved in tasks 3.4 and 3.5|:email:`task3.45-expands.eu-subscribe at desy.de`|:email:`task3.45-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp4 at expands.eu`|Information and discussion on **data analysis** related tasks|All ~50 people involved in WP4|:email:`wp4-expands.eu-subscribe at desy.de`|:email:`wp4-expands.eu-unsubscribe at desy.de`
-|:mailbox:`wp5 at expands.eu`|Information and discussion on **training** related tasks|All ~20 people involved in WP5|:email:`wp5-expands.eu-subscribe at desy.de`|:email:`wp5-expands.eu-unsubscribe at desy.de`
+|:mailbox:`wp5 at expands.eu`|Mailbox for all partners to send **training material**|2 people responsible for the training platform|Moderated|:email:`wp5-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp6 at expands.eu`|Information on **communication and outreach** for the project|All ~10 people involved in WP6|:email:`wp6-expands.eu-subscribe at desy.de`|:email:`wp6-expands.eu-unsubscribe at desy.de`
 
 ## Boards
