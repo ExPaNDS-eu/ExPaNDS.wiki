@@ -1,7 +1,5 @@
 In this page we link what we think can be useful tools for **FAIR data management** for the PaN communities. Most of these tools originate from the EOSC ecosystem.
 
-:construction: Table of contents :construction: 
-
 # General FAIR assessment
 ### [FAIR-Aware](https://fairaware.dans.knaw.nl/): Assess Your Knowledge of FAIR
 <a href='https://fairaware.dans.knaw.nl/'><img src="https://fairsfair.eu/sites/default/files/FAIR-Aware_English.png" alt="FAIR Aware - English" width="25%" float="right" align="right"></a>
