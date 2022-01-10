@@ -9,7 +9,7 @@ Developed by the **[FAIRsFAIR project](https://www.fairsfair.eu/)**.
 
 # Findability
 ### [B2FIND](http://b2find.eudat.eu/): Research data portal
-<a href='http://b2find.eudat.eu/'><img src="https://www.eudat.eu/sites/default/files/logo-b2find.png" alt="B2FIND logo" width="5%" float="right" align="right"></a>
+<a href='http://b2find.eudat.eu/'><img src="https://www.eudat.eu/sites/default/files/logo-b2find.png" alt="B2FIND logo" width="8%" float="right" align="right"></a>
 > B2FIND is an interdisciplinary  discovery portal for research output that allows free term search, results may be narrowed down using several facets, including spatial and temporal search options.
 
 Further developed by the **[DICE project](https://www.eudat.eu/projects/dice)**.
