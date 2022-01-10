@@ -1,4 +1,4 @@
-In this page we link what we think can be useful tools for **FAIR data management** for the PaN communities. Most of these tools all originate from the EOSC ecosystem.
+In this page we link what we think can be useful tools for **FAIR data management** for the PaN communities. Most of these tools originate from the EOSC ecosystem.
 
 :construction: Table of contents :construction: 
 
