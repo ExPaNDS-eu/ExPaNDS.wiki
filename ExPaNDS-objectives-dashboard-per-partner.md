@@ -69,7 +69,7 @@ To be discussed :construction:
 | DESY     | [Observer](https://www.eosc.eu/members/deutsches-elektronen-synchrotron-desy) :heavy_check_mark: |
 | Diamond  | :x:                                              |
 | EGI      | [Member](https://www.eosc.eu/members/egi-foundation) :heavy_check_mark: | [Diego in technical interoperability TF](https://www.eosc.eu/advisory-groups/technical-interoperability-data-and-services)
-| Elettra  | [Member](https://www.eosc.eu/members/elettra-sincrotrone-trieste-scpa) | 
+| Elettra  | [Member](https://www.eosc.eu/members/elettra-sincrotrone-trieste-scpa) :heavy_check_mark: | 
 | HZB      | :x: 
 | HZDR     | Not yet, potential observer :hourglass_flowing_sand: | [Uwe in SQ TF](https://www.eosc.eu/advisory-groups/infrastructures-quality-research-software)
 | MAX IV   | :x:
