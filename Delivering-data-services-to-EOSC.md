@@ -53,15 +53,15 @@ The service provider then does a scheduled harvesting of the metadata using thes
 ### Status of ExPaNDS facilities towards a reachable OAI-PMH endpoint
 | Facility | Data catalogue | Status of OAI-PMH endpoint   | Link  |
 | -        | -              | -                            | -     |
-| ALBA     | ICAT           | In progress - next weeks
+| ALBA     | ICAT           | Ready but not published
 | DESY     | SciCat         | Integrated in SciCat in the process of installation at PETRA
-| Diamond  | ICAT           | Planned                      |
+| Diamond  | ICAT           | Pending on ICAT              |
 | Elettra  | ICAT           | Ready - ICAT OAI-PMH plugin installed but not published |
 | HZB      | ICAT           | Working but need prior work on metadata |
 | HZDR     | Invenio        | In place - records available | https://rodare.hzdr.de/oai2d?verb=Identify 
 | MAX IV   | SciCat         | Implemented, not yet registered | 
 | PSI      | SciCat         | In place since 03.2021       | https://doi.psi.ch/oaipmh/oai?verb=Identify |
-| SOLEIL   | SciCat         | Integrated in SciCat in the process of installation at PETRA
+| SOLEIL   | SciCat         | Integrated in SciCat in the process of installation at SOLEIL
 | ISIS     | ICAT           | Currently under development as part of the ICAT implementation
 
 ### Use by harvesters
