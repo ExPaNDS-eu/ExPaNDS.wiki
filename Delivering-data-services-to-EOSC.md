@@ -1,34 +1,5 @@
 The report from our [workshop on how ExPaNDS is delivering its data services to PaNOSC and EOSC](https://indico.desy.de/event/29297/) is being published here. It is based on the content provided by the different speakers (see linked material in agenda above) and the discussions that followed.
 
-# Table of contents  
-- [OAI-PMH and its implementation for PaN data catalogues](#oai-pmh-and-its-implementation-for-pan-data-catalogues)
-	- [OAI-PMH](#oai-pmh)
-		- [Status of ExPaNDS facilities towards a reachable OAI-PMH endpoint](#status-of-expands-facilities-towards-a-reachable-oai-pmh-endpoint)
-		- [Use by harvesters](#use-by-harvesters)
-	- [SciCat implementation](#scicat-implementation)
-		- [What is SciCat](#what-is-scicat)
-		- [From the SciCat _datacalogue_ to SciCat OAI-PMH exposure](#from-the-scicat-datacalogue-to-scicat-oai-pmh-exposure)
-		- [Step by step deployment of the SciCat OAI-PMH](#step-by-step-deployment-of-the-scicat-oai-pmh)
-	- [ICAT implementation](#icat-implementation)
-		- [What is ICAT](#what-is-icat)
-		- [ICAT at PaN facilities](#icat-at-pan-facilities)
-		- [The ICAT component for OAI-PMH](#the-icat-component-for-oai-pmh)
-	- [Other data catalogues](#other-data-catalogues)
-- [B2FIND and PaN](#b2find-and-pan)
-	- [What is B2FIND](#what-is-b2find)
-	- [Specifications for metadata](#specifications-for-metadata)
-		- [API to expose metadata](#api-to-expose-metadata)
-		- [Metadata standards and usage](#metadata-standards-and-usage)
-	- [The advantages of defining a PaN keyword](#the-advantages-of-defining-a-pan-keyword)
-- [OpenAIRE](#openaire)
-	- [What is OpenAIRE](#what-is-openaire)
-	- [PROVIDE dashboard](#provide-dashboard)
-		- [Validate](#validate)
-		- [Register](#register)
-		- [Measure](#measure)
-		- [Enrich](#enrich)
-	- [Community Gateway's](#community-gateways)
-
 # OAI-PMH and its implementation for PaN data catalogues
 ## OAI-PMH
 The Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH) is a low barrier mechanism for repository interoperability.
