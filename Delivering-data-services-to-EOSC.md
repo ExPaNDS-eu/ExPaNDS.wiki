@@ -54,15 +54,15 @@ The service provider then does a scheduled harvesting of the metadata using thes
 | Facility | Data catalogue | Status of OAI-PMH endpoint   | Link  |
 | -        | -              | -                            | -     |
 | ALBA     | ICAT           | In progress - next weeks
-| DESY     | Custom         | Not planned yet
-| Diamond  | ICAT           | In progress - target date?   |
-| Elettra  | ICAT           |
-| HZB      | ICAT           | In progress - target date?   |
+| DESY     | SciCat         | Integrated in SciCat in the process of installation at PETRA
+| Diamond  | ICAT           | Planned                      |
+| Elettra  | ICAT           | Ready - ICAT OAI-PMH plugin installed but not published |
+| HZB      | ICAT           | Working but need prior work on metadata |
 | HZDR     | Invenio        | In place - records available | https://rodare.hzdr.de/oai2d?verb=Identify 
-| MAX IV   | SciCat         | In place but no data yet     | 
+| MAX IV   | SciCat         | Implemented, not yet registered | 
 | PSI      | SciCat         | In place since 03.2021       | https://doi.psi.ch/oaipmh/oai?verb=Identify |
-| SOLEIL   | SciCat         |
-| ISIS     |
+| SOLEIL   | SciCat         | Integrated in SciCat in the process of installation at PETRA
+| ISIS     | ICAT           | Currently under development as part of the ICAT implementation
 
 ### Use by harvesters
 Harvesters regularly use the OAI-PMH endpoint to harvest the metadata and store it locally to make it available to the end user. There is no direct request from a user to the endpoint. B2FIND is harvesting e.g. 100 000s of metadata records every day. **Flow control** can be configured at the endpoint, meaning each facility can define how much you expose at a time (default: 50).
