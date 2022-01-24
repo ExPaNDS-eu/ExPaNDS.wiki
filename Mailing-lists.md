@@ -12,7 +12,8 @@ You should be subscribed to the all-expands.eu mailing list as soon as you join 
 *Unsubscribing to ExPaNDS mailing lists is very easy and you can do it yourself, sending an empty email to the address provided in the 'How to unsubscribe' columns in this page.
 
 ## Work Packages
-Work packages mailing lists are **public lists** (everyone can send messages) and, with the exception of WP5, set to **automatically accept new subscribers**. You can subscribe sending an empty email to the address provided in the 'How to subscribe' column. FYI, they are currently mostly used within WP2, WP3 and WP4. 
+Work packages mailing lists are **public lists** (everyone can send messages) and, with the exception of WP5, set to **automatically accept new subscribers**. You can subscribe sending an empty email to the address provided in the 'How to subscribe' column. 
+
 |List address|Purpose|Recipients|How to subscribe|How to unsubscribe
 |-|-|-|-|-
 |:mailbox:`wp1 at expands.eu`|Information on **management and sustainability** for the project|All ~10 people involved in WP1|:email:`wp1-expands.eu-subscribe at desy.de`|:email:`wp1-expands.eu-unsubscribe at desy.de`
@@ -22,6 +23,7 @@ Work packages mailing lists are **public lists** (everyone can send messages) an
 |:mailbox:`wp4 at expands.eu`|Information and discussion on **data analysis** related tasks|All ~50 people involved in WP4|:email:`wp4-expands.eu-subscribe at desy.de`|:email:`wp4-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp5 at expands.eu`|Mailbox for all partners to send **training material**|2 people responsible for the training platform|Moderated|:email:`wp5-expands.eu-unsubscribe at desy.de`
 |:mailbox:`wp6 at expands.eu`|Information on **communication and outreach** for the project|All ~10 people involved in WP6|:email:`wp6-expands.eu-subscribe at desy.de`|:email:`wp6-expands.eu-unsubscribe at desy.de`
+|:mailbox:`eosc-onboarding at expands.eu`|Working group on **EOSC onboarding** for the project|All people interested in EOSC onboarding procedure, for WP3 and WP4 services in particular|:email:`eosc-onboarding-expands.eu-subscribe at desy.de`|:email:`eosc-onboarding-expands.eu-unsubscribe at desy.de`
 
 ## Boards
 Boards mailing lists are **private lists** and sending a message is moderated for non-subscribers. Subscription is restricted to board members, so please mention any change of board members to the project manager. Current members are identified in SharePoint's "ExPaNDS who's who.xlsx" file [to be found in this folder](https://dlsltd.sharepoint.com/:f:/r/sites/GRA0046/Shared%20Documents/General?csf=1&web=1&e=SgJGmU).
