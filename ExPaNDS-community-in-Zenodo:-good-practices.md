@@ -3,7 +3,7 @@ Everyone in the project can upload in [ExPaNDS's Zenodo community](https://zenod
 
 #### Files
 - always upload __.pdf files__, the native file is not mandatory (see [issue #30](https://github.com/ExPaNDS-eu/ExPaNDS/issues/30)) but you can add it as a second file if you want
-- if it is a deliverable, please make sure it is the __exact same version that was submitted to the EC portal__
+- if it is a deliverable, please make sure it is the __exact same version that is submitted to the EC portal__
 
 #### Communities
 - look for "ExPaNDS" in the `Community name` field and add it
