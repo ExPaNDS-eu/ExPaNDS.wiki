@@ -23,3 +23,12 @@ For all details on mailing lists, visit [this dedicated wiki page](https://githu
 
 ## How to connect to the Photon and Neutron chat facility?
 We also have a chat facility for all ExPaNDS and PaNOSC contributors to exchange directly and in a more agile environment than e-mails. If you have not received the invitation to join [panosc.slack.com](https://panosc.slack.com) yet, please remind us to add you, sending a mail to `info at expands.eu`.
+
+## How to add training material in the PaN training catalogue?
+Each ExPaNDS and PaNOSC contributor can reference training material in the [PaN training catalogue](https://pan-training.eu). All content is available publicly without authentication but you will need to be logged-in to add or modify material. You can [register in the platform directly](https://pan-training.hzdr.de/users/sign_up). 
+
+## How to publish in the ExPaNDS Zenodo community?
+Each ExPaNDS contributor can publish content in Zenodo and add it to the ExPaNDS community. Please refer to the [dedicated wiki page on good practices](https://github.com/ExPaNDS-eu/ExPaNDS/wiki/ExPaNDS-community-in-Zenodo:-good-practices).
+
+## How to be added to this ExPaNDS-eu GitHub organisation?
+Please just send your GitHub.com username to `info at expands.eu` and we will add you to the members.
