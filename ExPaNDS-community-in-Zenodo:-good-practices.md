@@ -20,7 +20,8 @@ Everyone in the project can upload in [ExPaNDS's Zenodo community](https://zenod
 
 #### Related/alternate identifiers
 - add the document's __references__ as `Related identifiers`, by default using the "is cited by this upload" relation type
+- use other types of relations if they are relevant, the important part is to think of using this feature because it makes links between records machine-readable and gives more visibility to both cited and citing material
 
 #### Contributors
-- add the document's __reviewers__ in the `Contributors` field, using "Other" for everyone
+- if any, add the document's __reviewers__ in the `Contributors` field, by default using "Other" for everyone
 
