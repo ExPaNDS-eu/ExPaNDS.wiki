@@ -49,11 +49,11 @@ N.B: the status towards a reachable OAI-PMH endpoint is [already monitored in th
 | EGI      | [Registered](https://marketplace.eosc-portal.eu/providers/egi-fed) :heavy_check_mark: | - [container registry from FedCloud](https://marketplace.eosc-portal.eu/services/egi-cloud-container-compute-beta) :heavy_check_mark: <br> + notebook service Binder instance will also be available (publication as the main component of the [EGI Notebooks service](https://marketplace.eosc-portal.eu/services/egi-notebooks) in progress) :hourglass_flowing_sand:
 | Elettra  | no :x:                                  | In progress (Jupyter is under evaluation locally) :hourglass_flowing_sand: | no :x: 
 | HZB      | N/A
-| HZDR     | Application is running :hourglass_flowing_sand: | OpenStack environment is provided, Jupyter NBs are in development, one pilot available :hourglass_flowing_sand: | One planned :hourglass_flowing_sand: 
-| MAX IV   | Not yet… will have to ask Lund University :hourglass_flowing_sand: | In progress (Jhub on k8s), not in EOSC :hourglass_flowing_sand:  | yes but not in EOSC :hourglass_flowing_sand: 
+| HZDR     | Application is running :hourglass_flowing_sand: | OpenStack environment is provided, Jupyter NBs are in development, one pilot available :hourglass_flowing_sand: | Plan to add THz spectroscopy running Jupyter notebook and full-field tomography use cases :hourglass_flowing_sand: 
+| MAX IV   | Not yet… will have to ask Lund University :hourglass_flowing_sand: | In progress (Jhub on k8s), not in EOSC :hourglass_flowing_sand:  | Plan to add ptycho-tomography use case :hourglass_flowing_sand: 
 | PSI      | [Registered](https://marketplace.eosc-portal.eu/providers/psi) :heavy_check_mark: | [NoMachine Remote Desktop Service](https://marketplace.eosc-portal.eu/services/remote-desktop-service) :heavy_check_mark: | 
 | SOLEIL   | Planned (to be discussed with our DG) :hourglass_flowing_sand:  | Planned :hourglass_flowing_sand: | Planned :hourglass_flowing_sand:
-| ISIS     | [Registered via STFC](https://marketplace.eosc-portal.eu/providers/ukri_-_stfc) :heavy_check_mark: | No :x: | No :x:
+| ISIS     | [Registered via STFC](https://marketplace.eosc-portal.eu/providers/ukri_-_stfc) :heavy_check_mark: | Plan to register DAAS platform in EOSC :hourglass_flowing_sand: | Plan to add SANS and reflectometry use cases in Jupyter notebooks in virtual machines :hourglass_flowing_sand: 
 
 ## Objective 5: to raise the level of awareness and competence in FAIR data practices within user communities
 :dart: _500 participants in total to all ExPaNDS training workshops_
