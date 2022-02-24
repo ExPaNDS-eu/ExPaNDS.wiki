@@ -2,8 +2,13 @@ This catalogue aims at compiling the workshops and presentations (co-)organised 
 
 | Date | Topic | Link to presentations | Recording |
 |:-:|:-:| - |:-:| 
+| 2020/02/11 | Data catalogues | [Joint ExPaNDS and PaNOSC WP3² Meeting](https://indico.esss.lu.se/event/1373/)
+| 2020/04/22 | Data analysis | Container orchestration workshop: _missing link_
+| 2020/04/30 | Ontologies | WP3 Ontology Alignment: _missing link_
 | 2020/10/08 | Technical Coordination | [ExPaNDS/PaNOSC and CALIPSOplus Technical Coordination Workshop : "I - The Portal Architecture test experience"](https://indico.cells.es/event/249/contributions/) | [:movie_camera:](https://expands.eu/presentations/)
+| 2020/11/02 | EOSC | [Achieving a Photon and Neutron community federated cloud in EOSC](https://indico.egi.eu/event/5000/sessions/4482/)
 | 2020/11/09 | PaN EOSC symposium | [Booklet of presentations from the PaN EOSC Symposium 2020](https://doi.org/10.5281/zenodo.4279166) | [:movie_camera:](https://expands.eu/presentations/)
+| 2020/11/10 | Annual meeting | Presentations from WP days in [PaNOSC GitHub](https://github.com/panosc-eu/panosc/tree/master/Work%20Packages/WP9%20Outreach%20and%20communication/Presentations/2nd%20Annual%20Meeting%202020) and in [SharePoint](https://dlsltd.sharepoint.com/:f:/r/sites/GRA0046-PRV/Shared%20Documents/General/Meetings/Annual%20meeting%202020)
 | 2021/01/12 | Data management | PaN ESCAPE data management workshop: _missing link_ | ? |
 | 2021/02/04 | UmbrellaID | [umbrellaID Technical Training](https://indico.psi.ch/event/10773/) |
 | 2021/03/23 | PaN-learning | [Train the Trainers - PaNOSC/ExPaNDS workshop](https://indico.esss.lu.se/event/2499/overview)
