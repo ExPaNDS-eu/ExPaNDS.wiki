@@ -4,7 +4,6 @@ This catalogue aims at compiling the workshops and presentations (co-)organised 
 |:-:|:-:| - |:-:| 
 | 2020/02/11 | Data catalogues | [Joint ExPaNDS and PaNOSC WP3² Meeting](https://indico.esss.lu.se/event/1373/)
 | 2020/04/22 | Data analysis | Container orchestration workshop: _missing link_
-| 2020/04/30 | Ontologies | WP3 Ontology Alignment: _missing link_
 | 2020/10/08 | Technical Coordination | [ExPaNDS/PaNOSC and CALIPSOplus Technical Coordination Workshop : "I - The Portal Architecture test experience"](https://indico.cells.es/event/249/contributions/) | [:movie_camera:](https://expands.eu/presentations/)
 | 2020/11/02 | EOSC | [Achieving a Photon and Neutron community federated cloud in EOSC](https://indico.egi.eu/event/5000/sessions/4482/)
 | 2020/11/09 | PaN EOSC symposium | [Booklet of presentations from the PaN EOSC Symposium 2020](https://doi.org/10.5281/zenodo.4279166) | [:movie_camera:](https://expands.eu/presentations/)
