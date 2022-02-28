@@ -6,6 +6,7 @@ Find here all you need to know about ExPaNDS' mailing lists. For privacy reasons
 |-|-|-|-|-
 |:mailbox:`all at expands.eu`|General information for **all contributors and observers**|All ~100 people involved in ExPaNDS|Private, moderated for non-subscribers|:email:`all-expands.eu-unsubscribe at desy.de`
 |:mailbox:`info at expands.eu`|**Contact address** in ExPaNDS website for external inquiries and access requests|~5 people of ExPaNDS communication team|Public list|:email:`info-expands.eu-unsubscribe at desy.de`
+|:mailbox:`office at expands.eu`|**Coordinator's contact address** for internal inquiries|ExPaNDS coordinator and project manager|Public list|-
 
 You should be subscribed to the all-expands.eu mailing list as soon as you join the project but in case you are not, please send a request to `info at expands.eu`.
 
