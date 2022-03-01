@@ -2,8 +2,19 @@ The target values for the KPIs associated to each objective were defined followi
 
 ## Objective 1: to deliver the EOSC to the wide variety of Photon and Neutron users
 :dart: _14000 scientists reached by ExPaNDS dissemination_
-
-To be discussed :construction: 
+| Facility | Status of ambassador engagement from user community    | Actions taken for senior level engagement                  |
+| -------- | ------------------------------------------------------ | ---------------------------------------------------------- |
+| ALBA     |                                                        |
+| DESY     |                                                        | 
+| Diamond  | Active community of 40 ambassadors, developing several use cases | 
+| EGI      | 
+| Elettra  | 
+| HZB      | 
+| HZDR     | 
+| MAX IV   | 
+| PSI      | 
+| SOLEIL   | 
+| ISIS     |                                                        | Brian to discuss FAIR with LENS chair
 
 ## Objective 2: to enable FAIR scientific data at European national RIs
 :dart: _10/10 facilities with a plan to implement at least one FAIR-related action as a direct effect of ExPaNDS_
@@ -58,7 +69,19 @@ N.B: the status towards a reachable OAI-PMH endpoint is [already monitored in th
 ## Objective 5: to raise the level of awareness and competence in FAIR data practices within user communities
 :dart: _500 participants in total to all ExPaNDS training workshops_
 
-To be discussed :construction: 
+| Facility | Plans for ExPaNDS-related training workshops at facility level | Plans to advertise the pan-training.eu platform at facility level |
+| -------- | -------------------------------------------------------------- | ---------------------------------------------------------- |
+| ALBA     |                                                                |
+| DESY     |                                                                | 
+| Diamond  | 
+| EGI      | 
+| Elettra  | 
+| HZB      | 
+| HZDR     | 
+| MAX IV   | 
+| PSI      | 
+| SOLEIL   | 
+| ISIS     |                                                      
 
 ## Objective 6: to engage with the EOSC programme to empower national RI user communities and to maintain sustainability
 :dart: _5/11 partners in the EOSC Association_
