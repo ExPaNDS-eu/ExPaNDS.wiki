@@ -22,6 +22,7 @@ This catalogue aims at compiling the workshops and presentations (co-)organised 
 | 2021/11/15 | FAIR | [Assessing the FAIRness of a prototypical PaN instrument at BESSY II Talk](https://doi.org/10.5281/zenodo.6059994) | [:movie_camera:](https://expands.eu/presentations/)
 | 2021/11/16 | Data catalogues | [Data Hub Use Cases for ExPaNDS and PaNOSC](https://indico.esss.lu.se/event/2874/)
 | 2021/12/07 | Data catalogues | [ExPaNDS session for gap and issue assessment](https://indico.maxiv.lu.se/event/5012/timetable/#20211207)
+| 2022/01/24 | Data catalogues | [DAPHNE4NFDI: Science driven data management solutions for the user community](https://github.com/ExPaNDS-eu/ExPaNDS/tree/master/WP3/DAPHNE4NFDI_20220124)
 | 2022/02/17 | PaNET ontology | PaNET ontology workshop indico?
 | 2022/03/02 | FAIR | Metadata framework validation presentations: pending | pending
 
