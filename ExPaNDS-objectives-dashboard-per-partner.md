@@ -97,5 +97,5 @@ N.B: the status towards a reachable OAI-PMH endpoint is [already monitored in th
 | HZDR     | Not yet, potential observer :hourglass_flowing_sand: | [Uwe in SQ TF](https://www.eosc.eu/advisory-groups/infrastructures-quality-research-software)
 | MAX IV   | :x:
 | PSI      | :x:
-| SOLEIL   | In the process of applying as an observer :hourglass_flowing_sand: 
+| SOLEIL   | [Observer](https://eosc.eu/members/synchrotron-soleil) :heavy_check_mark:
 | ISIS     | No - subject to UKRI position in HE programme :hourglass_flowing_sand: | [Juan in RoP TF](https://www.eosc.eu/advisory-groups/rules-participation-compliance-monitoring)
