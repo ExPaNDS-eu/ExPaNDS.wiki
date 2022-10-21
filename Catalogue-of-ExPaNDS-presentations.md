@@ -32,6 +32,7 @@ This catalogue aims at compiling the workshops and presentations (co-)organised 
 | 2022/06/14 | All-hands | [PaNOSC & ExPaNDS Prague F2F meeting](https://indico.eli-laser.eu/event/12/overview) - _presentations missing_ :warning: 
 | 2022/07/13 | Open data | Open Data for healthier societies: a virtuous cycle? | [:movie_camera:](https://youtu.be/02dN-3hfYus)
 | 2022/09/16 | Data analysis | [VISA workshop presentations](https://doi.org/10.5281/zenodo.7108457) | [:movie_camera:](https://expands.eu/presentations/)
+| 2022/09/22 | EOSC | [PaN community beyond ExPaNDS and PaNOSC](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/Presentations/EGI%20Conference%202022/EGI-conference-2022-TeodorIvanoaica.pptx)
 | 2022/10/18 | PaN EOSC symposium | [Indico](https://indico.eli-laser.eu/event/18/overview) - presentations? | recording?
 
 
