@@ -22,20 +22,19 @@ The target values for the KPIs associated to each objective were defined followi
 ## Objective 3: to make national RI data accessible to user communities via the EOSC
 :dart: _Progress towards FAIR (meta)data catalogue at 65%_
 
-N.B: the status towards a reachable OAI-PMH endpoint is [already monitored in this table](https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Delivering-data-services-to-EOSC#status-of-expands-facilities-towards-a-reachable-oai-pmh-endpoint).
-| Facility | PaN search API endpoint status                   | Open data catalogue in EOSC status                       |
-| -------- | ------------------------------------------------ | -------------------------------------------------------- |
-| ALBA     | Pending on ICAT :hourglass_flowing_sand:         | Not planned :x:
-| DESY     | Integrated in SciCAT in the process of installation at PETRA :hourglass_flowing_sand: | Planned :hourglass_flowing_sand: 
-| Diamond  | Pending on ICAT :hourglass_flowing_sand:         | Planned :hourglass_flowing_sand: 
-| EGI      | Hosting central PaN search portal :question:     | N/A
-| Elettra  | Pending on ICAT :hourglass_flowing_sand:         | Planned :hourglass_flowing_sand: 
-| HZB      | Pending on ICAT :hourglass_flowing_sand:         | Not considered yet :x:
-| HZDR     | Interface between RODARE and PaN search open :hourglass_flowing_sand: | Partly done :hourglass_flowing_sand: 
-| MAX IV   | Internally deployed, testing planned :hourglass_flowing_sand: | Planned :hourglass_flowing_sand: 
-| PSI      | Internally only for now, external host identified and migrate in Spring/summer 2022 :hourglass_flowing_sand: | [PSI public data repository](https://marketplace.eosc-portal.eu/services/psi-public-data-repository) :heavy_check_mark: 
-| SOLEIL   | Integrated in SciCAT in the process of installation at SOLEIL | Not considered yet :x:
-| ISIS     | Currently under development as part of the ICAT implementation :hourglass_flowing_sand: | Not considered yet :x:
+| Facility | Data catalogue | OAI-PMH endpoint status      | PaN search API endpoint status      | Open data catalogue in EOSC status   |
+| -------- | -------------- | ---------------------------- | ----------------------------------- | ------------------------------------ | 
+| ALBA     | ICAT           | Ready but not published      | Pending on ICAT :hourglass_flowing_sand: | Not planned :x:
+| DESY     | SciCat         | Integrated in SciCat in the process of installation at PETRA :hourglass_flowing_sand: | | Planned :hourglass_flowing_sand:
+| Diamond  | ICAT           | Pending on ICAT              | Pending on ICAT :hourglass_flowing_sand: | Planned :hourglass_flowing_sand: 
+| EGI      | N/A            | Hosting central PaN search portal :question:     | N/A
+| Elettra  | ICAT           | Ready - ICAT OAI-PMH plugin installed but not published | Pending on ICAT :hourglass_flowing_sand: | Planned :hourglass_flowing_sand:
+| HZB      | ICAT           | Working but need prior work on metadata | Pending on ICAT :hourglass_flowing_sand: | Not considered yet :x:
+| HZDR     | Invenio        | [In place - records available](https://rodare.hzdr.de/oai2d?verb=Identify) | Interface between RODARE and PaN search open :hourglass_flowing_sand: | Partly done :hourglass_flowing_sand: 
+| MAX IV   | SciCat         | [In place - records available](https://scicat.maxiv.lu.se/openaire/oai?verb=Identify) | Internally deployed, testing planned :hourglass_flowing_sand: | Planned :hourglass_flowing_sand: 
+| PSI      | SciCat         | [In place - records available](https://doi.psi.ch/oaipmh/oai?verb=Identify) | Internally only for now, external host identified and migrate in Spring/summer 2022 :hourglass_flowing_sand: | [PSI public data repository](https://marketplace.eosc-portal.eu/services/psi-public-data-repository) :heavy_check_mark:
+| SOLEIL   | SciCat         | Integrated in SciCat in the process of installation at SOLEIL | Integrated in SciCAT in the process of installation at SOLEIL | Not considered yet :x:
+| ISIS     | ICAT           | [In place - records available](https://icat-dev.isis.stfc.ac.uk/oaipmh/request?verb=Identify) | Currently under development as part of the ICAT implementation :hourglass_flowing_sand: | Not considered yet :x:
 
 ## Objective 4: to enrich the set of data services available in the EOSC with services from national RIs
 :dart: _5 reference analysis pipelines available in EOSC and 10/11 partners registered as service providers in EOSC_
