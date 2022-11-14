@@ -32,7 +32,7 @@ The target values for the KPIs associated to each objective were defined followi
 | HZB      | ICAT           | Working but need prior work on metadata | Pending on ICAT :hourglass_flowing_sand: | Not considered yet :x:
 | HZDR     | Invenio        | [In place - records available](https://rodare.hzdr.de/oai2d?verb=Identify) | Interface between RODARE and PaN search open :hourglass_flowing_sand: | Partly done :hourglass_flowing_sand: 
 | MAX IV   | SciCat         | [In place - records available](https://scicat.maxiv.lu.se/openaire/oai?verb=Identify) | Internally deployed, testing planned :hourglass_flowing_sand: | Planned :hourglass_flowing_sand: 
-| PSI      | SciCat         | [In place - records available](https://doi.psi.ch/oaipmh/oai?verb=Identify) | [In place](https://dacat.psi.ch/panosc-explorer/) | [PSI public data repository](https://marketplace.eosc-portal.eu/services/psi-public-data-repository) :heavy_check_mark:
+| PSI      | SciCat         | [In place - records available](https://doi.psi.ch/oaipmh/oai?verb=Identify) | [In place](https://dacat.psi.ch/panosc-explorer/) | [PSI public data repository](https://marketplace.eosc-portal.eu/datasources/eosc.psi.f1a79f572f95bc2fbea5cdc40ef4eb22) :heavy_check_mark:
 | SOLEIL   | SciCat         | Integrated in SciCat in the process of installation at SOLEIL | Integrated in SciCAT in the process of installation at SOLEIL | Not considered yet :x:
 | ISIS     | ICAT           | [In place - records available](https://icat-dev.isis.stfc.ac.uk/oaipmh/request?verb=Identify) | Currently under development as part of the ICAT implementation :hourglass_flowing_sand: | Not considered yet :x:
 
