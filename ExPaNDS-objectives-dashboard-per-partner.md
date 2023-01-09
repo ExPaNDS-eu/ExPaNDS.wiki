@@ -34,7 +34,7 @@ The target values for the KPIs associated to each objective were defined followi
 | MAX IV   | SciCat         | [In place - records available](https://scicat.maxiv.lu.se/openaire/oai?verb=Identify) :heavy_check_mark: | [In place](https://data.panosc.eu) :heavy_check_mark: | Planned :hourglass_flowing_sand: 
 | PSI      | SciCat         | [In place - records available](https://doi.psi.ch/oaipmh/oai?verb=Identify) :heavy_check_mark: | [In place](https://dacat.psi.ch/panosc-explorer/) :heavy_check_mark:| [PSI public data repository](https://marketplace.eosc-portal.eu/datasources/eosc.psi.f1a79f572f95bc2fbea5cdc40ef4eb22) :heavy_check_mark:
 | SOLEIL   | SciCat         | Integrated in SciCat in the process of installation at SOLEIL | Integrated in SciCAT in the process of installation at SOLEIL | Not considered yet :x:
-| ISIS     | ICAT           | [In place - records available (prod)](https://icatisis.esc.rl.ac.uk/oaipmh/request?verb=Identify)[In place - records available](https://icat-dev.isis.stfc.ac.uk/oaipmh/request?verb=Identify) :heavy_check_mark: | Currently under development as part of the ICAT implementation :hourglass_flowing_sand: | Not considered yet :x:
+| ISIS     | ICAT           | [In place - records available (prod)](https://icatisis.esc.rl.ac.uk/oaipmh/request?verb=Identify) <br> [In place - records available (dev)](https://icat-dev.isis.stfc.ac.uk/oaipmh/request?verb=Identify) <br> :heavy_check_mark: | Currently under development as part of the ICAT implementation :hourglass_flowing_sand: | Not considered yet :x:
 
 ## Objective 4: to enrich the set of data services available in the EOSC with services from national RIs
 :dart: _5 reference analysis pipelines available in EOSC and 10/11 partners registered as service providers in EOSC_
