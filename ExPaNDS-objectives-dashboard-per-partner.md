@@ -62,7 +62,7 @@ The target values for the KPIs associated to each objective were defined followi
 | -------- | ------------------------------------------------ | -------------------------------------------------------- |
 | ALBA     | [Member](https://www.eosc.eu/members/consorcio-para-la-construccion-equipamiento-y-explotacion-del-laboratorio-de-luz-de) :heavy_check_mark: | 
 | DESY     | [Observer](https://www.eosc.eu/members/deutsches-elektronen-synchrotron-desy) :heavy_check_mark: |
-| Diamond  | :x:                                              |
+| Diamond  | Not possible                                     |
 | EGI      | [Member](https://www.eosc.eu/members/egi-foundation) :heavy_check_mark: | [Diego in technical interoperability TF](https://www.eosc.eu/advisory-groups/technical-interoperability-data-and-services)
 | Elettra  | [Member](https://www.eosc.eu/members/elettra-sincrotrone-trieste-scpa) :heavy_check_mark: | 
 | HZB      | :x: 
@@ -70,4 +70,4 @@ The target values for the KPIs associated to each objective were defined followi
 | MAX IV   | :x:
 | PSI      | :x:
 | SOLEIL   | [Observer](https://eosc.eu/members/synchrotron-soleil) :heavy_check_mark:
-| ISIS     | No - subject to UKRI position in HE programme :hourglass_flowing_sand: | [Juan in RoP TF](https://www.eosc.eu/advisory-groups/rules-participation-compliance-monitoring)
+| ISIS     | Not possible                        | [Juan in RoP TF](https://www.eosc.eu/advisory-groups/rules-participation-compliance-monitoring)
