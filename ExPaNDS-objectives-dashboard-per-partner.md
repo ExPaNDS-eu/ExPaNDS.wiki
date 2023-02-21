@@ -28,8 +28,8 @@ The target values for the KPIs associated to each objective were defined followi
 | DESY     | SciCat         | Integrated in SciCat in the process of installation at PETRA :hourglass_flowing_sand: | | Planned :hourglass_flowing_sand:
 | Diamond  | ICAT           | Pending on ICAT              | Pending on ICAT :hourglass_flowing_sand: | Planned :hourglass_flowing_sand: 
 | EGI      | N/A            | Hosting central PaN search portal :question:     | N/A
-| Elettra  | ICAT           | Ready - ICAT OAI-PMH plugin installed but not published | Pending on ICAT :hourglass_flowing_sand: | Planned :hourglass_flowing_sand:
-| HZB      | ICAT           | Working but need prior work on metadata | Pending on ICAT :hourglass_flowing_sand: | Not considered yet :x:
+| Elettra  | ICAT           | [In place - records available](https://data.ceric-eric.eu/oaipmh/request?verb=Identify) :heavy_check_mark: | [In place](https://vuo.elettra.eu/pls/vuo/open_access_data_portal.show_search) :heavy_check_mark: | Planned :hourglass_flowing_sand:
+| HZB      | ICAT           | [In place - records available](https://data.helmholtz-berlin.de/oaipmh/request?verb=Identify) :heavy_check_mark: | Pending on ICAT :hourglass_flowing_sand: | Not considered yet :x:
 | HZDR     | Invenio        | [In place - records available](https://rodare.hzdr.de/oai2d?verb=Identify) :heavy_check_mark:| Interface between RODARE and PaN search open :hourglass_flowing_sand: | Partly done :hourglass_flowing_sand: 
 | MAX IV   | SciCat         | [In place - records available](https://scicat.maxiv.lu.se/openaire/oai?verb=Identify) :heavy_check_mark: | [In place](https://data.panosc.eu) :heavy_check_mark: | Planned :hourglass_flowing_sand: 
 | PSI      | SciCat         | [In place - records available](https://doi.psi.ch/oaipmh/oai?verb=Identify) :heavy_check_mark: | [In place](https://dacat.psi.ch/panosc-explorer/) :heavy_check_mark:| [PSI public data repository](https://marketplace.eosc-portal.eu/datasources/eosc.psi.f1a79f572f95bc2fbea5cdc40ef4eb22) :heavy_check_mark:
