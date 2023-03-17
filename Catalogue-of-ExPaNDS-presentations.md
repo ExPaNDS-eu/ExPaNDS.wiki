@@ -5,7 +5,7 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2019/09/17 | FAIR | [Fostering a FAIR research culture - what works](https://www.opensciencefair.eu/past-editions/2019/97-workshops/241-fostering-a-fair-research-culture-what-works)
 | 2020/02/11 | Data catalogues | [Joint ExPaNDS and PaNOSC WP3² Meeting](https://indico.esss.lu.se/event/1373/)
 | 2020/04/22 | Data analysis | Container orchestration workshop :warning: 
-| 2020/10/01 | FAIR | [FAIR for facilities](https://pan-training.eu/materials/fair-for-facilities) and [the FAIR experiment](https://pan-training.eu/materials/the-fair-experiment)| [:movie_camera:](https://expands.eu/presentations/)
+| 2020/10/01 | FAIR | [FAIR for facilities](https://pan-training.eu/materials/fair-for-facilities) and [the FAIR experiment](https://pan-training.eu/materials/the-fair-experiment)| [:movie_camera:](https://vimeo.com/493620481) and [:movie_camera:](https://vimeo.com/493767139)
 | 2020/10/08 | Technical Coordination | [ExPaNDS/PaNOSC and CALIPSOplus Technical Coordination Workshop : "I - The Portal Architecture test experience"](https://indico.cells.es/event/249/contributions/) | [:movie_camera:](https://expands.eu/presentations/)
 | 2020/11/02 | EOSC | [Achieving a Photon and Neutron community federated cloud in EOSC](https://indico.egi.eu/event/5000/sessions/4482/)
 | 2020/11/09 | PaN EOSC symposium | [Booklet of presentations from the PaN EOSC Symposium 2020](https://doi.org/10.5281/zenodo.4279166) | [:movie_camera:](https://expands.eu/presentations/)
@@ -35,7 +35,7 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2022/02/07 | FAIR | [Towards FAIR research data management at CECAM workshop](https://agbeltran.github.io/talks/2022-02-07-CECAM-MADICES)
 | 2022/02/17 | PaNET ontology | PaNET ontology workshop :warning:
 | 2022/03/02 | FAIR | Metadata framework validation presentations :warning: | [:movie_camera:](https://vimeo.com/685211186)
-| 2022/04/04 | Data catalogues | [Workshop on metadata catalogues](https://doi.org/10.5281/zenodo.6414117) | [:movie_camera:](https://expands.eu/presentations/)
+| 2022/04/04 | Data catalogues | [Workshop on metadata catalogues](https://doi.org/10.5281/zenodo.6414117) | [:movie_camera:](https://vimeo.com/695852712)
 | 2022/04/05 | EOSC | [Science des Photons et des Neutrons et EOSC : PaNOSC et ExPaNDS](https://eoscfrance2022.sciencesconf.org/399277)
 | 2022/04/08 | EOSC | [EOSC, un atout pour la recherche](https://indico.esrf.fr/event/5/)
 | 2022/05/03 | UmbrellaID | [UmbrellaID Workshop: Keycloak](https://indico.psi.ch/event/12701/) | [:microphone:](https://umbrellaid.org/zoom/2022-05-03-UmbrellaID-Workshop-Session-1.mp4) and [:microphone:](https://umbrellaid.org/zoom/2022-05-03-UmbrellaID-Workshop-Session-2.mp4)
@@ -45,15 +45,16 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2022/07/13 | Open data | Open Data for healthier societies: a virtuous cycle? | [:movie_camera:](https://youtu.be/02dN-3hfYus)
 | 2022/08/26 | FAIR | ExPaNDS - Towards FAIR and open photon and neutron data at IXS 2022 :warning: 
 | 2022/08/29 | FAIR | [What the ExPaNDS project provides as tools promoting FAIR open data sources and data analysis services for Photon and Neutron facilities](https://www.esuo.eu/18th-and-2022-annual-meeting-of-the-european-synchrotron-and-fel-user-organisation/) at 18th ESUO GA
-| 2022/09/16 | Data analysis | [VISA workshop presentations](https://doi.org/10.5281/zenodo.7108457) | [:movie_camera:](https://expands.eu/presentations/)
+| 2022/09/16 | Data analysis | [VISA workshop presentations](https://doi.org/10.5281/zenodo.7108457) | [:movie_camera:](https://vimeo.com/753854451)
 | 2022/09/18 | Open data | [Challenges towards Open Data in science](https://indico.ifca.es/event/2452/contributions/12495/)
 | 2022/09/22 | EOSC | [PaN community beyond ExPaNDS and PaNOSC](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/Presentations/EGI%20Conference%202022/EGI-conference-2022-TeodorIvanoaica.pptx)
 | 2022/09/26 | FAIR | FAIR self-assessment workshop #2
 | 2022/10/10 | FAIR | [FAIR data in the Photon and Neutron community](https://indico.lip.pt/event/1249/contributions/4433/) at IBERGRID
 | 2022/10/17 | Open science | [Open science and data at SOLEIL](https://gcm2022.sciencesconf.org/data/pages/OpenScience_Data_at_SOLEIL_B_GAGEY_202210117.pdf) at GANIL
 | 2022/10/18 | PaN EOSC symposium | [Indico](https://indico.eli-laser.eu/event/18/overview) - presentations? | recording?
+| 2022/11/03 | Data catalogues | [Joint ExPaNDS and PaNOSC WP3 meeting](https://doi.org/10.5281/zenodo.7428550) | [:movie_camera:](https://vimeo.com/775112529)
 | 2022/11/04 | Data management | [HZDR data management day](https://www.hzdr.de/db/Cms?pOid=67367&pNid=5)
-| 2023/01/23 | All-hands | [ExPaNDS closing event](https://indico.desy.de/event/36892/)
+| 2023/01/23 | All-hands | [ExPaNDS closing event](https://indico.desy.de/event/36892/) :warning: | :warning: 
 
 
 
