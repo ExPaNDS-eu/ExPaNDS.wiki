@@ -11,7 +11,6 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2020/11/09 | PaN EOSC symposium | [Booklet of presentations from the PaN EOSC Symposium 2020](https://doi.org/10.5281/zenodo.4279166) | [:movie_camera:](https://expands.eu/presentations/)
 | 2020/11/10 | All-hands | Presentations from WP days in [PaNOSC GitHub](https://github.com/panosc-eu/panosc/tree/master/Work%20Packages/WP9%20Outreach%20and%20communication/Presentations/2nd%20Annual%20Meeting%202020) and in [SharePoint](https://dlsltd.sharepoint.com/:f:/r/sites/GRA0046-PRV/Shared%20Documents/General/Meetings/Annual%20meeting%202020)
 | 2021/01/12 | Data management | PaN ESCAPE data management workshop :warning: | :warning: |
-| 2021/01/12 | FAIR | [Invigorating the FAIR principles for surface science](https://docs.google.com/presentation/d/1p-ukzrvwDCiGXIdZmvZaJsOi3KZhy4uCQYAYrvhFTgk/edit?usp=sharing) | [:movie_camera:](https://youtu.be/zMLjwpLZ-WQ) at 1:10:00
 | 2021/01/28 | PIDs | [Best practice sharing meeting - DOIs/PIDs for datasets - policy and implementation](https://docs.google.com/document/d/1Z8jDMCDfq7NiPFnGPUPglqX1tEkaP_TtfPqq7iKNquU/edit?usp=sharing)
 | 2021/02/04 | UmbrellaID | [umbrellaID Technical Training](https://indico.psi.ch/event/10773/) |
 | 2021/03/23 | PaN-learning | [Train the Trainers - PaNOSC/ExPaNDS workshop](https://indico.esss.lu.se/event/2499/overview)
@@ -29,6 +28,7 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2021/11/15 | FAIR | [Assessing the FAIRness of a prototypical PaN instrument at BESSY II Talk](https://doi.org/10.5281/zenodo.6059994) | [:movie_camera:](https://vimeo.com/647450948)
 | 2021/11/16 | Data catalogues | [Data Hub Use Cases for ExPaNDS and PaNOSC](https://indico.esss.lu.se/event/2874/)
 | 2021/12/07 | Data catalogues | [ExPaNDS session for gap and issue assessment](https://indico.maxiv.lu.se/event/5012/timetable/#20211207)
+| 2022/01/12 | FAIR | [Invigorating the FAIR principles for surface science](https://docs.google.com/presentation/d/1p-ukzrvwDCiGXIdZmvZaJsOi3KZhy4uCQYAYrvhFTgk/edit?usp=sharing) | [:movie_camera:](https://youtu.be/zMLjwpLZ-WQ) at 1:10:00
 | 2022/01/20 | FAIR | [ExPaNDS: Bringing FAIR photon and neutron data to the European Open Science Cloud](https://ukri.mediasite.com/mediasite/Showcase/opensciencecafe/Presentation/0af04e37dd704410b1fd760eca770c861d/Channel/75eb0342db6543f886595d14cd5aa8a55f)
 | 2022/01/24 | Data catalogues | [DAPHNE4NFDI: Science driven data management solutions for the user community](https://github.com/ExPaNDS-eu/ExPaNDS/tree/master/WP3/DAPHNE4NFDI_20220124)
 | 2022/02/03 | FAIR | [The role of Helmholtz Partners in FAIR related Photon and Neutron EU Projects](https://doi.org/10.48440/os.helmholtz.044) - see pages 138-158
