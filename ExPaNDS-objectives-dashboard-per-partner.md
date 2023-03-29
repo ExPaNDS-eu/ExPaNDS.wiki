@@ -63,12 +63,12 @@ The target values for the KPIs associated to each objective were defined followi
 | -------- | ------------------------------------------------ | -------------------------------------------------------- |
 | ALBA     | [Member](https://www.eosc.eu/members/consorcio-para-la-construccion-equipamiento-y-explotacion-del-laboratorio-de-luz-de) :heavy_check_mark: | 
 | DESY     | [Observer](https://www.eosc.eu/members/deutsches-elektronen-synchrotron-desy) :heavy_check_mark: |
-| Diamond  | Not possible                                     |
+| Diamond  | Not possible (UK)                                     |
 | EGI      | [Member](https://www.eosc.eu/members/egi-foundation) :heavy_check_mark: | [Diego in technical interoperability TF](https://www.eosc.eu/advisory-groups/technical-interoperability-data-and-services)
 | Elettra  | [Member](https://www.eosc.eu/members/elettra-sincrotrone-trieste-scpa) :heavy_check_mark: | 
-| HZB      | :x: 
+| HZB      | Application in progress :hourglass_flowing_sand: 
 | HZDR     | Not yet, potential observer :hourglass_flowing_sand: | [Uwe in SQ TF](https://www.eosc.eu/advisory-groups/infrastructures-quality-research-software)
 | MAX IV   | [Member](https://www.eosc.eu/members/lund-university-lu) :heavy_check_mark: 
-| PSI      | :x:
+| PSI      | Not possible (Switzerland)
 | SOLEIL   | [Observer](https://eosc.eu/members/synchrotron-soleil) :heavy_check_mark:
-| ISIS     | Not possible                        | [Juan in RoP TF](https://www.eosc.eu/advisory-groups/rules-participation-compliance-monitoring)
+| ISIS     | Not possible (UK)                        | [Juan in RoP TF](https://www.eosc.eu/advisory-groups/rules-participation-compliance-monitoring)
