@@ -5,6 +5,7 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2019/09/17 | FAIR | [Fostering a FAIR research culture - what works](https://www.opensciencefair.eu/past-editions/2019/97-workshops/241-fostering-a-fair-research-culture-what-works)
 | 2020/02/11 | Data catalogues | [Joint ExPaNDS and PaNOSC WP3² Meeting](https://indico.esss.lu.se/event/1373/)
 | 2020/04/22 | Data analysis | Container orchestration workshop :warning: 
+| 2020/07/15 | EOSC | [Onboarding ExPaNDS services to the EOSC](https://github.com/ExPaNDS-eu/ExPaNDS/blob/master/WP1/20200715-EOSC-Onboarding-Presentation/Expands-EOSC-provider-onboarding_v1.pptx) | [:movie_camera:](https://github.com/ExPaNDS-eu/ExPaNDS/blob/master/WP1/20200715-EOSC-Onboarding-Presentation/2020-07-15%2015.05%20GTM-P%20Onboarding%20ExPaNDS%20services%20to%20the%20EOSC.mp4)
 | 2020/10/01 | FAIR | [FAIR for facilities](https://pan-training.eu/materials/fair-for-facilities) and [the FAIR experiment](https://pan-training.eu/materials/the-fair-experiment)| [:movie_camera:](https://vimeo.com/493620481) and [:movie_camera:](https://vimeo.com/493767139)
 | 2020/10/08 | Technical Coordination | [ExPaNDS/PaNOSC and CALIPSOplus Technical Coordination Workshop : "I - The Portal Architecture test experience"](https://indico.cells.es/event/249/contributions/) | [:movie_camera:](https://expands.eu/presentations/)
 | 2020/11/02 | EOSC | [Achieving a Photon and Neutron community federated cloud in EOSC](https://indico.egi.eu/event/5000/sessions/4482/)
