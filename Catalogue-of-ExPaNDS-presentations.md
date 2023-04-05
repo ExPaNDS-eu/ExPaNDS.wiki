@@ -22,6 +22,8 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2021/06/10 | FAIR | Introduction to FAIR and research data management to support FAIR data | [:movie_camera:](https://youtu.be/yS_4xrvUPVk)
 | 2021/06/21 | FAIR | Reusing the FAIR experiment | [:movie_camera:](https://youtu.be/3RcOKZ5fRcI)
 | 2021/06/18 | Data catalogues | [ExPaNDS WP3 status update](https://indico.psi.ch/event/11468/)
+| 2021/06/18 | PIDs | [Openly reproducible PIDs as a factor of FAIRness in data sharing practices](https://doi.org/10.5281/zenodo.4980522) | [:movie_camera:](https://www.youtube.com/watch?v=KKkZ36YTZlY&list=PLbISfqJh3Tstmx6CgrBmYI7lyyVXiY5VE&index=19&t=1632s)
+| 2021/06/18 | Engagement | [ExPaNDS and the neutron and synchrotron light source science community](https://repository.eoscsecretariat.eu/index.php/s/ERebmpJcyjFRqcx/download?path=%2F18%20June%2F0900%20-%20Implementation%20of%20EOSC%2FBreakout%202%20-%20Researcher%20engagement%20and%20adoption%201&files=02%20-%20Isabelle%20Boscaro-Clarke%20-%20ExPaNDS.pdf&downloadStartSecret=ypjcc5ue9yl) | [:movie_camera:](https://www.youtube.com/watch?v=rltBKww_S7M&list=PLbISfqJh3Tstmx6CgrBmYI7lyyVXiY5VE&index=20&t=642s)
 | 2021/09/30 | FAIR | [ExPaNDS Librarian Symposium Report and presentations](https://doi.org/10.5281/zenodo.5973069) | 1:[:movie_camera:](https://vimeo.com/675857001) 2:[:movie_camera:](https://vimeo.com/675860373)
 | 2021/10/19 | Data analysis | [EOSC - Workshop: Bridging from theory to practice with EOSC-Synergy](https://indico.egi.eu/event/5464/sessions/4743/#20211019)
 | 2021/10/22 | FAIR | [Persistent Identifiers (PIDs) for Facilities Research Workshop - Presentations](https://doi.org/10.5281/zenodo.6024624) | [:movie_camera:](https://vimeo.com/676015892)
@@ -55,6 +57,7 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2022/10/18 | PaN EOSC symposium | [Indico](https://indico.eli-laser.eu/event/18/overview) - presentations? | recording?
 | 2022/11/03 | Data catalogues | [Joint ExPaNDS and PaNOSC WP3 meeting](https://doi.org/10.5281/zenodo.7428550) | [:movie_camera:](https://vimeo.com/775112529)
 | 2022/11/04 | Data management | [HZDR data management day](https://www.hzdr.de/db/Cms?pOid=67367&pNid=5)
+| 2022/11/15 | Training | [The Training Catalogue for Photon and Neutron Data Services](https://symposium22.eoscfuture.eu/wp-content/uploads/2022/11/Knodel_PaN-Training_EOSC.pdf)
 | 2023/01/23 | All-hands | [ExPaNDS closing event](https://indico.desy.de/event/36892/) :warning: | :warning: 
 
 
