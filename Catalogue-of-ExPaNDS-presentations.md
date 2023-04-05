@@ -57,7 +57,7 @@ This catalogue aims at compiling the workshops and events (co-)organised by ExPa
 | 2022/10/18 | PaN EOSC symposium | [Indico](https://indico.eli-laser.eu/event/18/overview) - presentations? | recording?
 | 2022/11/03 | Data catalogues | [Joint ExPaNDS and PaNOSC WP3 meeting](https://doi.org/10.5281/zenodo.7428550) | [:movie_camera:](https://vimeo.com/775112529)
 | 2022/11/04 | Data management | [HZDR data management day](https://www.hzdr.de/db/Cms?pOid=67367&pNid=5)
-| 2022/11/15 | Training | [The Training Catalogue for Photon and Neutron Data Services](https://symposium22.eoscfuture.eu/wp-content/uploads/2022/11/Knodel_PaN-Training_EOSC.pdf)
+| 2022/11/15 | Training | [The Training Catalogue for Photon and Neutron Data Services](https://symposium22.eoscfuture.eu/wp-content/uploads/2022/11/Knodel_PaN-Training_EOSC.pdf) | [:movie_camera:](https://youtu.be/KeqMNC3fwQc?list=PLbISfqJh3TsvLr2xF7xaLiqFVYW1nvQz4)
 | 2023/01/23 | All-hands | [ExPaNDS closing event](https://indico.desy.de/event/36892/) :warning: | :warning: 
 
 
